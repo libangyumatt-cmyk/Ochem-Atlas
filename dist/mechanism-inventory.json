@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "reactions": [
     {
       "id": "proton-transfer",
@@ -5058,6 +5058,616 @@
           "afterStatus": "teaching-model",
           "coverageBasis": "Authored condensed structural teaching event; grouped-stage limitations explicit",
           "limitations": "No unique existing SORG code: surface/metal-redox/SET or grouped microscopic sequence is outside the defined codebook. Alternatives such as 1111 association omit the defining redox/spin process; no new code is introduced."
+        }
+      ]
+    },
+    {
+      "id": "carbonyl-hydration",
+      "name": "Carbonyl hydration",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/carbonyl-hydration.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1113",
+          "title": "Make the second C–O bond",
+          "equation": "CH₂=O + HO⁻ + H₂O → HOCH₂O⁻ + H₂O",
+          "focusedImage": "mechanisms/v050/carbonyl-hydration-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Protonate the alkoxide",
+          "equation": "HOCH₂O⁻ + H₂O → HOCH₂OH + HO⁻",
+          "focusedImage": "mechanisms/v050/carbonyl-hydration-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "cyclic-hemiacetal",
+      "name": "Cyclic hemiacetal formation",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/cyclic-hemiacetal.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1122",
+          "title": "Activate the aldehyde",
+          "equation": "HO(CH₂)₃CHO + H₃O⁺ → HO(CH₂)₃CH=OH⁺ + H₂O",
+          "focusedImage": "mechanisms/v050/cyclic-hemiacetal-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        },
+        {
+          "index": 2,
+          "code": "1113",
+          "title": "Close a five-membered ring",
+          "equation": "HO(CH₂)₃CH=OH⁺ + H₂O → Protonated cyclic hemiacetal + H₂O",
+          "focusedImage": "mechanisms/v050/cyclic-hemiacetal-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 3,
+          "code": "1122",
+          "title": "Release the catalyst",
+          "equation": "Protonated cyclic hemiacetal + H₂O → Oxolan-2-ol + H₃O⁺",
+          "focusedImage": "mechanisms/v050/cyclic-hemiacetal-3.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "keto-enol",
+      "name": "Base-catalyzed keto–enol tautomerization",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/keto-enol.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1122",
+          "title": "Form the enolate",
+          "equation": "CH₃CHO + HO⁻ → CH₂=CH–O⁻ + H₂O",
+          "focusedImage": "mechanisms/v050/keto-enol-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1122 tracks proton exchange. The same arrows also redistribute the adjacent π system."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Protonate at oxygen",
+          "equation": "CH₂=CH–O⁻ + H₂O → CH₂=CHOH + HO⁻",
+          "focusedImage": "mechanisms/v050/keto-enol-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities."
+        }
+      ]
+    },
+    {
+      "id": "mannich",
+      "name": "Mannich aminoalkylation",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/mannich.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Connect enol and iminium",
+          "equation": "CH₃C(OH)=CH₂ + CH₂=N⁺(CH₃)₂ → CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂",
+          "focusedImage": "mechanisms/v050/mannich-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1133 describes the coupled enol and iminium π changes. A single-center addition label would omit the donor-side reorganization."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Transfer the proton to nitrogen",
+          "equation": "CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂ → CH₃COCH₂CH₂NH⁺(CH₃)₂",
+          "focusedImage": "mechanisms/v050/mannich-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Grouped proton relay. 1122 records its net bond exchange without specifying individual solvent steps."
+        }
+      ]
+    },
+    {
+      "id": "henry",
+      "name": "Henry nitroaldol addition",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/henry.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1122",
+          "title": "Generate a nitronate",
+          "equation": "CH₃NO₂ + HO⁻ + CH₂O → CH₂=N⁺(O⁻)₂ + H₂O + CH₂O",
+          "focusedImage": "mechanisms/v050/henry-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1122 follows proton exchange. The nitronate contributors are alternative drawings of one ion."
+        },
+        {
+          "index": 2,
+          "code": "1133",
+          "title": "Add from carbon",
+          "equation": "CH₂=N⁺(O⁻)₂ + H₂O + CH₂O → ⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O",
+          "focusedImage": "mechanisms/v050/henry-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "This contributor shows a coupled π redistribution. A C-centered nitronate drawing emphasizes ordinary carbonyl addition instead."
+        },
+        {
+          "index": 3,
+          "code": "1122",
+          "title": "Protonate the nitroalkoxide",
+          "equation": "⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O → HOCH₂CH₂N⁺(=O)O⁻ + HO⁻",
+          "focusedImage": "mechanisms/v050/henry-3.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities."
+        }
+      ]
+    },
+    {
+      "id": "darzens",
+      "name": "Darzens condensation",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/darzens.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Combine the enolate and carbonyl",
+          "equation": "CH₃OC(O⁻)=CHCl + CH₂O → CH₃OC(=O)CH(Cl)CH₂O⁻",
+          "focusedImage": "mechanisms/v050/darzens-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1133 emphasizes reorganization of the O-centered enolate contributor and the aldehyde. The C-centered alternative looks like local addition."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Expel chloride and close the epoxide",
+          "equation": "CH₃OC(=O)CH(Cl)CH₂O⁻ → Methyl oxirane-2-carboxylate + Cl⁻",
+          "focusedImage": "mechanisms/v050/darzens-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "sulfur-ylide",
+      "name": "Corey–Chaykovsky epoxidation",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/sulfur-ylide.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1113",
+          "title": "Create a betaine",
+          "equation": "(CH₃)₂S⁺–CH₂⁻ + CH₂O → (CH₃)₂S⁺–CH₂–CH₂–O⁻",
+          "focusedImage": "mechanisms/v050/sulfur-ylide-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Displace the sulfide",
+          "equation": "(CH₃)₂S⁺–CH₂–CH₂–O⁻ → (CH₃)₂S + oxirane",
+          "focusedImage": "mechanisms/v050/sulfur-ylide-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "nitrile-hydration",
+      "name": "Nitrile hydration to an amide",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/nitrile-hydration.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": null,
+          "title": "Add hydroxide to a nitrile",
+          "equation": "CH₃C≡N + HO⁻ + H₂O → CH₃C(OH)=N⁻ + H₂O",
+          "focusedImage": "mechanisms/v050/nitrile-hydration-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "The 1113 definition assumes a planar–tetrahedral change. A linear–trigonal addition falls outside that definition."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Make an imidic acid",
+          "equation": "CH₃C(OH)=N⁻ + H₂O → CH₃C(OH)=NH + HO⁻",
+          "focusedImage": "mechanisms/v050/nitrile-hydration-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        },
+        {
+          "index": 3,
+          "code": "1122",
+          "title": "Move the π bond to oxygen",
+          "equation": "CH₃C(OH)=NH + HO⁻ → CH₃C(=O)NH⁻ + H₂O",
+          "focusedImage": "mechanisms/v050/nitrile-hydration-3.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1122 tracks proton exchange. The same arrows also redistribute the adjacent π system."
+        },
+        {
+          "index": 4,
+          "code": "1122",
+          "title": "Protonate the amidate",
+          "equation": "CH₃C(=O)NH⁻ + H₂O → CH₃CONH₂ + HO⁻",
+          "focusedImage": "mechanisms/v050/nitrile-hydration-4.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities."
+        }
+      ]
+    },
+    {
+      "id": "allylic-sn2-prime",
+      "name": "Allylic SN2′ substitution",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/allylic-sn2-prime.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Replace across the allyl system",
+          "equation": "CH₂=CHCH(Cl)CH₃ + HS⁻ → HSCH₂CH=CHCH₃ + Cl⁻",
+          "focusedImage": "mechanisms/v050/allylic-sn2-prime-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1133 records the coupled shift. Direct SN2 at the chlorine-bearing carbon would instead leave the alkene in place."
+        }
+      ]
+    },
+    {
+      "id": "cope-elimination",
+      "name": "Cope elimination",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/cope-elimination.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Remove a syn β-H",
+          "equation": "CH₃CH₂N⁺(CH₃)₂O⁻ → CH₂=CH₂ + (CH₃)₂NOH",
+          "focusedImage": "mechanisms/v050/cope-elimination-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "1133 is a provisional polar reading of this syn Ei process. A cyclic transition geometry invites comparison with 1333. The code alone cannot settle the orbital description."
+        }
+      ]
+    },
+    {
+      "id": "bromolactonization",
+      "name": "Bromolactonization",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/bromolactonization.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Bridge the alkene",
+          "equation": "CH₂=CH(CH₂)₂CO₂⁻ + Br₂ → Tethered bromonium carboxylate + Br⁻",
+          "focusedImage": "mechanisms/v050/bromolactonization-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 2,
+          "code": "1122",
+          "title": "Capture from the tether",
+          "equation": "Tethered bromonium carboxylate + Br⁻ → 5-(Bromomethyl)oxolan-2-one + Br⁻",
+          "focusedImage": "mechanisms/v050/bromolactonization-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-shift-15",
+      "name": "Thermal [1,5] hydrogen shift",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/hydrogen-shift-15.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1333",
+          "title": "Carry H across five carbons",
+          "equation": "CH₂=CH–CH=CH–CH₂–H → H–CH₂–CH=CH–CH=CH₂",
+          "focusedImage": "mechanisms/v050/hydrogen-shift-15-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "wittig-23",
+      "name": "[2,3]-Wittig rearrangement",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/wittig-23.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1333",
+          "title": "Rearrange an allylic ether anion",
+          "equation": "⁻CH₂–O–CH₂–CH=CH₂ → ⁻O–CH₂–CH₂–CH=CH₂",
+          "focusedImage": "mechanisms/v050/wittig-23-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "benzilic-rearrangement",
+      "name": "Benzilic acid rearrangement",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/benzilic-rearrangement.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1113",
+          "title": "Add hydroxide to benzil",
+          "equation": "PhCOCOPh + HO⁻ → PhC(O⁻)(OH)C(=O)Ph",
+          "focusedImage": "mechanisms/v050/benzilic-rearrangement-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 2,
+          "code": "1133",
+          "title": "Migrate a phenyl group",
+          "equation": "PhC(O⁻)(OH)C(=O)Ph → HOOC–C(O⁻)Ph₂",
+          "focusedImage": "mechanisms/v050/benzilic-rearrangement-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 3,
+          "code": "1122",
+          "title": "Form benzilate",
+          "equation": "HOOC–C(O⁻)Ph₂ → ⁻OOC–C(OH)Ph₂",
+          "focusedImage": "mechanisms/v050/benzilic-rearrangement-3.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Grouped proton relay. The net proton exchange is shown without a solvent structure."
+        }
+      ]
+    },
+    {
+      "id": "cheletropic-so2",
+      "name": "Cheletropic sulfur dioxide addition",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/cheletropic-so2.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1333",
+          "title": "Make two bonds to sulfur",
+          "equation": "CH₂=CH–CH=CH₂ + SO₂ → 3-Sulfolene",
+          "focusedImage": "mechanisms/v050/cheletropic-so2-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        }
+      ]
+    },
+    {
+      "id": "alkoxy-scission",
+      "name": "Alkoxy radical β-scission",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/alkoxy-scission.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": null,
+          "title": "Fragment an alkoxy radical",
+          "equation": "(CH₃)₃CO• → (CH₃)₂C=O + •CH₃",
+          "focusedImage": "mechanisms/v050/alkoxy-scission-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "2211 describes radical bond formation. The simultaneous fragmentation of a C–C bond and formation of a π bond has no precise entry in the existing codebook."
+        }
+      ]
+    },
+    {
+      "id": "radical-disproportionation",
+      "name": "Radical disproportionation",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/radical-disproportionation.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "2222",
+          "title": "Terminate by transferring H",
+          "equation": "CH₃CH₂• + H–CH₂CH₂• → CH₃CH₂–H + CH₂=CH₂",
+          "focusedImage": "mechanisms/v050/radical-disproportionation-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "2222 emphasizes H-atom transfer. It does not describe the extra π bond or distinguish termination from propagation."
+        }
+      ]
+    },
+    {
+      "id": "thiol-ene",
+      "name": "Radical thiol–ene addition",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/thiol-ene.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "2211",
+          "title": "Add a thiyl radical",
+          "equation": "CH₃S• + CH₂=CHCH₃ + HSCH₃ → CH₃SCH₂CH•CH₃ + HSCH₃",
+          "focusedImage": "mechanisms/v050/thiol-ene-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Inherited event label. Its meaning is limited to the stated teaching model."
+        },
+        {
+          "index": 2,
+          "code": "2222",
+          "title": "Pass the radical to another sulfur",
+          "equation": "CH₃SCH₂CH•CH₃ + HSCH₃ → CH₃SCH₂CH₂CH₃ + •SCH₃",
+          "focusedImage": "mechanisms/v050/thiol-ene-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        }
+      ]
+    },
+    {
+      "id": "amine-electron-transfer",
+      "name": "Amine single-electron transfer",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/amine-electron-transfer.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": null,
+          "title": "Transfer one electron",
+          "equation": "PhNMe₂ + PINO• → [PhNMe₂]•⁺ + PINO⁻",
+          "focusedImage": "mechanisms/v050/amine-electron-transfer-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "The O4 and R4 axes allow electron transfer. No complete code in this codebook describes this event, and no unique geometry digit is assigned."
+        }
+      ]
+    },
+    {
+      "id": "morita-baylis-hillman",
+      "name": "Morita–Baylis–Hillman reaction",
+      "beforeStatus": "new",
+      "beforeFigure": null,
+      "afterStatus": "teaching-model",
+      "afterFigure": "mechanisms/v050/morita-baylis-hillman.svg",
+      "afterDisplayed": true,
+      "events": [
+        {
+          "index": 1,
+          "code": "1133",
+          "title": "Add a tertiary amine",
+          "equation": "Me₃N + CH₂=CHC(=O)Me + CH₂O → Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O",
+          "focusedImage": "mechanisms/v050/morita-baylis-hillman-1.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 2,
+          "code": "1133",
+          "title": "Form a carbon–carbon bond",
+          "equation": "Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O → Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me",
+          "focusedImage": "mechanisms/v050/morita-baylis-hillman-2.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
+        },
+        {
+          "index": 3,
+          "code": "1122",
+          "title": "Exchange protons through the medium",
+          "equation": "Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me → Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me",
+          "focusedImage": "mechanisms/v050/morita-baylis-hillman-3.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Grouped acid–base steps. H7 tracks the net exchange. Solvent can exchange proton identities, and 1122 omits the accompanying π changes."
+        },
+        {
+          "index": 4,
+          "code": "1133",
+          "title": "Eliminate and recover the amine",
+          "equation": "Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me → Me₃N + CH₂=C(CH₂OH)C(=O)Me",
+          "focusedImage": "mechanisms/v050/morita-baylis-hillman-4.svg",
+          "afterStatus": "teaching-model",
+          "coverageBasis": "Checked arrow sources, endpoints and formal electron inventory",
+          "limitations": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders."
         }
       ]
     }

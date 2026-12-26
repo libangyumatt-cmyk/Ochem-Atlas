@@ -3,7 +3,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const {JSDOM,VirtualConsole}=require('jsdom');
 const D=JSON.parse(fs.readFileSync('dist/data.json','utf8'));
-assert.match(fs.readFileSync('dist/index.html','utf8'),/app\.js\?v=0\.4\.0/);
+assert.match(fs.readFileSync('dist/index.html','utf8'),/app\.js\?v=0\.5\.0/);
 let assertions=0;
 function app({storage='[]',blocked=false,hash=''}={}){
  const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(String(e)));
@@ -14,7 +14,7 @@ function app({storage='[]',blocked=false,hash=''}={}){
  w.HTMLDialogElement.prototype.close=function(){this.open=false;this.dispatchEvent(new w.Event('close'));};
  if(blocked)Object.defineProperty(w,'localStorage',{value:{getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}}});
  else w.localStorage.setItem('sorg-saved-v1',storage);
- for(const f of ['data.js','core.js','diagrams.js','learning.js','research-data.js','foundations.js','scf-demo.js','research.js','app.js'])w.eval(fs.readFileSync('dist/'+f,'utf8'));
+ for(const f of ['data.js','core.js','diagrams.js','learning.js','research-data.js','foundations.js','scf-demo.js','research.js','electron-flow.js','flow.js','fluoride/series.js','fluoride-fields.js','fluoride.js','app.js'])w.eval(fs.readFileSync('dist/'+f,'utf8'));
  const $=s=>d.querySelector(s), $$=s=>[...d.querySelectorAll(s)];
  const click=s=>{const el=$(s);assert.ok(el,'missing '+s);el.click();};
  const change=(s,value,type='change')=>{const el=$(s);if(el.type==='checkbox')el.checked=value;else el.value=value;el.dispatchEvent(new w.Event(type,{bubbles:true}));};
@@ -23,6 +23,29 @@ function app({storage='[]',blocked=false,hash=''}={}){
 }
 let t=app();assert.equal(t.ids().length,D.reactions.length);
 assert.equal(t.$$('.foundation-lesson').length,5);
+assert.equal(t.$$('#flow-compare [data-model="0"] option').length,170);
+assert.equal(t.$$('#flow-compare [data-preset]').length,7);
+assert.equal(t.$$('#model-response [data-fr-path]').length,2);
+assert.equal(t.$$('#model-response [data-level]').length,2);
+assert.equal(t.$$('#model-response [data-fr-step]').length,5);
+assert.equal(t.$$('#model-response [data-atom-pair]').length,10);
+assert.equal(t.$('#model-response').open,false);
+for(const level of ['rhf','dense']){
+ t.click('#model-response [data-level="'+level+'"]');
+ for(const [i,n] of [0,1,3,5,6].entries()){
+  t.click('#model-response [data-fr-step="'+i+'"]');
+  for(const track of ['anti','back']){
+   const root='#model-response [data-fr-path="'+track+'"]';
+   const record=t.w.SorgFluoride.cases[level+'-'+track];
+   assert.ok(t.$(root+' .fr-energy').textContent.includes(record.frames[n].energyEh.toFixed(8)));
+   assert.equal(t.$$(root+' svg .fr-atom').length,5);
+   assert.equal(t.$$(root+' svg .fr-active').length,1);
+   assert.equal(t.$$(root+' .fr-picked').length,1);
+   assert.ok(t.$(root+' .fr-vibration').textContent.includes(Math.abs(record.frequencies[0]).toFixed(1)+'i'));
+   assert.doesNotMatch(t.$(root).innerHTML,/NaN|undefined|Infinity/);
+  }
+ }
+}
 assert.match(t.$('#scf-readout').textContent,/scalar model is not a molecular calculation/);
 t.change('#scf-feedback','0.8','input');t.change('#scf-mix','1','input');assert.match(t.$('#scf-feedback-value').textContent,/0.80 eV/);assert.match(t.$('#scf-mix-value').textContent,/1.00/);
 assert.equal(t.$$('.foundation-lesson .equation math').length,6);
@@ -127,7 +150,15 @@ for(const r of D.reactions){
  t.click(`.card-title[data-open="${r.id}"]`);assert.equal(t.$('#reaction-dialog').open,true);assert.equal(t.$('#dialog-title').textContent,r.name);
  assert.equal(t.$$('.full-step').length,r.steps.length);
  assert.equal(t.$$('.source-figure img').length,r.figure.display?1:0);
- for(let i=0;i<r.steps.length;i++){t.click(`[data-step="${i}"]`);assert.equal(t.$('.step-equation').textContent,r.steps[i].equation);assert.equal(t.$$('.why-item').length,4);assertions++;}
+ for(let i=0;i<r.steps.length;i++){t.click(`[data-step="${i}"]`);assert.equal(t.$('.step-equation').textContent,r.steps[i].equation);assert.equal(t.$$('.why-item').length,4);
+  const graphic=r.steps[i].eventFigure;
+  assert.equal(t.$('.event-focus img')?.getAttribute('src')??null,graphic?.src??null);
+  assert.equal(Boolean(t.$('.mechanism-svg')),!graphic);
+  const interactive=t.w.SorgFlow.has(r.id,i);
+  assert.equal(Boolean(t.$('#flow-reader')),interactive);
+  assert.equal(Boolean(t.$('.flow-original')),interactive);
+  if(interactive&&graphic)assert.equal(t.$('.flow-original a').getAttribute('href'),graphic.src);
+  assertions++;}
  for(const tab of ['data','sources','mechanism']){t.click(`[data-tab="${tab}"]`);assert.equal(t.$('#panel-'+tab).hidden,false);assertions++;}
  if(r.releaseAdded){assert.ok(t.$('#panel-sources').textContent.includes(r.referenceLocators[0]));assert.ok(!/undefined|null/.test(t.$('#panel-sources').textContent));if(r.aliases.length)assert.ok(t.$('#dialog-zh').textContent.includes(r.aliases[0]));assertions++;}
  const img=t.$('.source-figure img');if(img){img.dispatchEvent(new t.w.Event('error'));assert.equal(img.hidden,true);assert.equal(t.$('.source-figure .image-error').hidden,false);}

@@ -1,5 +1,11 @@
 # SORG · Organic Reaction Atlas
 
+v0.5.0 adds **20 reaction models** to the retained v0.4.0 catalog. The atlas now covers 120 reactions and 377 listed events across 15 families. The [electron-flow workbench](dist/index.html#electron-flow) compares 170 mapped events from 70 reactions. Try E2 versus Diels–Alder, switch to SN2 versus carbonyl addition, or choose any two events. Open either event to trace an arrow, place its electrons or inspect the bond-order and charge changes.
+
+The [fluoride comparison](dist/index.html#model-response) pairs anti-E2 and backside SN2 on F⁻ + CH₃CH₂Cl. Switch between RHF and B3LYP, select a contact and inspect calculated electron-density slices at five local displacements. [Methods and replay](research/fluoride/README.md) specify the inputs, checks, independent fluoroethane trial and limitations. These local samples establish neither a complete IRC nor a kinetic prediction.
+
+The [v0.5.0 audit](V050_AUDIT.md) describes the data model, checks and limits. Run `python3 build_v050.py` to regenerate this layer from the retained catalog. Use `python3 verify-v050.py` to check preservation, electron inventories and drawings. With the pinned RDKit dependency, `python3 verify-flow-rdkit.py` also sanitizes 240 states and compares 140 endpoint SMILES across all 70 interactive entries.
+
 v0.4.0 expands the library to **100 reactions and 338 listed stages** across 15 families, with 69 authored additions and embedded structural mechanism sheets. [V040_AUDIT.md](V040_AUDIT.md) records the inventory, scoped teaching mechanisms, unassigned SORG boundaries, preservation checks and testing limits. No new quantum calculation was performed.
 
 v0.3.7-r4 independently reproduces the IRC overshoot and tests smaller steps and an independent initial segment. Full IRC validation remains incomplete; see [the r4 audit](V037_R4_AUDIT.md).
@@ -12,7 +18,7 @@ Each reaction panel presents the stated substrate, reagents, scoped sequential e
 
 Search, same-event S/O/R/G filters, saved items, and deep links such as `#reaction/sn2` work in the browser. Every reaction has an electronic-structure section that distinguishes proposed observables from literature findings and missing calculations.
 
-Current release work: v0.3.7 adds a reproducible butadiene + ethylene Diels–Alder electronic-structure case alongside the retained SN2 and carbonyl cases. See [V037_AUDIT.md](V037_AUDIT.md) and [reproduction instructions](research/diels-alder/README.md) for actual calculations and limitations. The [r1 verification follow-up](V037_FOLLOWUP_AUDIT.md) replaces the initially partially relaxed 1.9 Å point with an independently checked constrained geometry and regenerated electronic fields. Earlier release notes below describe their historical scope.
+The earlier v0.3.7 release added a reproducible butadiene + ethylene Diels–Alder electronic-structure case alongside the retained SN2 and carbonyl cases. See [V037_AUDIT.md](V037_AUDIT.md) and [reproduction instructions](research/diels-alder/README.md) for actual calculations and limitations. The [r1 verification follow-up](V037_FOLLOWUP_AUDIT.md) replaces the initially partially relaxed 1.9 Å point with an independently checked constrained geometry and regenerated electronic fields. Earlier release notes below describe their historical scope.
 
 The [r2 scientific validation audit](V037_R2_AUDIT.md) records newly checkpointed bidirectional IRC attempts, independent endpoint/path checks and targeted method diagnostics. The v0.3.7-r2 report records a failed product-endpoint minimum check and interruption of remaining computations; the laboratory retains the original constrained series and exposes the interruption and verified source records. A “Validated IRC” series requires separate path, endpoint and electronic-field verification.
 
@@ -38,16 +44,19 @@ The site's computational workflow explains model definition, conformer and solve
 Open `dist/index.html` in a modern browser, or serve it locally:
 
 ```sh
-python3 -m http.server 8000 --directory dist
+python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-The app and structured data load locally. Embedded mechanism images and cited sources use external URLs and need network access. Saved items stay in browser storage.
+Open `http://127.0.0.1:8000/#electron-flow` for the full experience. A double-click on `dist/index.html` also opens the mapped arrows, exercises and fluoride slices in Chromium. Browser restrictions on `file:` URLs block the earlier orbital and reaction laboratories from loading their JSON. The new structural artwork and fields are local. Cited publications and some legacy resources require internet access. Saved items stay in browser storage.
 
 `build_data.py` defines the original entries and classifications; `english_content.py` contains the specific English editorial text for each event; `quantum_literature.py` holds literature tables and their scope notes. `qc_review.py` applies the documented v0.2.6 corrections and review metadata; `v028_content.py` adds reaction-specific scientific copy without changing numeric codes. `build_figures.py` generates the four earlier SVGs, and `v028_figures.py` generates the five new mechanism sheets. The separate `dist/learning.js` holds four guided exercises, explicitly curated event features, optional nonnumeric descriptors, and three evidence narratives; it does not alter reaction records. See `AUDIT.md` and `audit/` for all 70 original event dispositions, figure reviews and link requests. Change the relevant files, then regenerate and validate:
 
 ```sh
 python3 build_data.py
+python3 build_reaction_systems.py
+python3 build_research.py
 npm ci --ignore-scripts
+cp node_modules/three/build/three.core.js dist/vendor/three.core.js
 npm test
 python3 package_source.py
 node --check dist/app.js

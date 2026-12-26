@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "updated": "2026-11-01",
+  "version": "0.5.0",
+  "updated": "2026-12-26",
   "axes": [
     {
       "key": "S",
@@ -399,6 +399,146 @@
       "url": "https://doi.org/10.1021/cr050992x",
       "publisher": "American Chemical Society",
       "scope": "Pd/Cu and copper-free variants, side reactions and mechanistic models.",
+      "checked": null
+    },
+    "flow-hydrate": {
+      "title": "Addition of water to carbonyls, §19.5",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_%28Morsch_et_al.%29/19%3A_Aldehydes_and_Ketones-_Nucleophilic_Addition_Reactions/19.05%3A_Nucleophilic_Addition_of_Water-_Hydration",
+      "scope": "Base-catalyzed hydration of aldehydes and ketones, including formaldehyde.",
+      "checked": null
+    },
+    "flow-hemi2": {
+      "title": "Cyclic structures and hemiacetals, §25.5",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/%40api/deki/pages/36457/pdf/25.5%253A%2BCyclic%2BStructures%2Bof%2BMonosaccharides%2B-%2BAnomers.pdf#page=2",
+      "scope": "Five-membered hemiacetal from 4-hydroxybutanal, introductory example before sugar cyclization.",
+      "checked": null
+    },
+    "flow-enol": {
+      "title": "Enols, §23.2",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Courses/University_of_Illinois_Springfield/UIS%3A_CHE_269_%28Morsch_and_Andrews%29/Chapters/Chapter_23%3A_Carbonyl_Alpha_Substitution_Reactions/23.2_Enols",
+      "scope": "Base-catalyzed enol formation through an enolate.",
+      "checked": null
+    },
+    "flow-mannich": {
+      "title": "Mannich reaction",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Reactions/Organic_Reactions/Mannich_Reaction",
+      "scope": "Enol addition to an iminium electrophile. The drawing isolates the C–C-forming part and net proton transfer.",
+      "checked": null
+    },
+    "flow-henry2": {
+      "title": "Spectroscopic study of a cinchona alkaloid-catalyzed Henry reaction",
+      "publisher": "ACS Omega",
+      "url": "https://doi.org/10.1021/acsomega.7b01713",
+      "scope": "Nitroalkane deprotonation and C–C addition to aldehydes. The cited catalyst and substrate series differ from this minimal model.",
+      "checked": null
+    },
+    "flow-darzens": {
+      "title": "Darzens condensation",
+      "publisher": "UCLA Illustrated Glossary of Organic Chemistry",
+      "url": "https://www.chem.ucla.edu/~harding/IGOC/D/darzens_condensation.html",
+      "scope": "Aldehyde capture by an α-halo ester enolate followed by epoxide formation.",
+      "checked": null
+    },
+    "flow-sylide": {
+      "title": "Review of the sulfur ylide-mediated Corey–Chaykovsky reaction",
+      "publisher": "RSC Advances",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12499417/",
+      "scope": "Sulfonium ylide addition and betaine closure. This is a small illustrative substrate.",
+      "checked": null
+    },
+    "flow-nitrile": {
+      "title": "Chemistry of nitriles, §20.7",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_%28Morsch_et_al.%29/20%253A_Carboxylic_Acids_and_Nitriles/20.07%253A_Chemistry_of_Nitriles",
+      "scope": "Hydroxide attack on nitriles, imidic acid tautomerization and further hydrolysis.",
+      "checked": null
+    },
+    "flow-sn2prime": {
+      "title": "Nucleophilic conjugate substitution of a secondary allyl chloride",
+      "publisher": "ChemTube3D, University of Liverpool",
+      "url": "https://www.chemtube3d.com/sn2prime_allylchloride_sh/",
+      "scope": "Conjugate substitution of a secondary allylic chloride by hydrosulfide.",
+      "checked": null
+    },
+    "flow-cope": {
+      "title": "Cope elimination",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Organic_Chemistry_Glossary/Cope_Elimination",
+      "scope": "Amine oxides and β-hydrogen transfer during Cope elimination.",
+      "checked": null
+    },
+    "flow-halogood": {
+      "title": "Recent advances in γ-butyrolactones, §3.1.2",
+      "publisher": "Molecules",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7967234/",
+      "scope": "§3.1.2, halolactonization of pentenoic acids. The simple carboxylate illustrates the ring-closure logic.",
+      "checked": null
+    },
+    "flow-hydrogenshift": {
+      "title": "Examples of sigmatropic rearrangements, §29.8",
+      "publisher": "Chemistry LibreTexts",
+      "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_%28Morsch_et_al.%29/29%3A_Orbitals_and_Organic_Chemistry_-_Pericyclic_Reactions/29.08%3A_Some_Examples_of_Sigmatropic_Rearrangements",
+      "scope": "Thermal suprafacial [1,5] hydrogen shifts. A parent diene isolates atom reassignment.",
+      "checked": null
+    },
+    "flow-wittig2": {
+      "title": "The [2,3]-Wittig rearrangement",
+      "publisher": "Organic Reactions",
+      "url": "https://www.organicreactions.org/pubchapter/the-23-wittig-rearrangement/",
+      "scope": "Oxycarbanion migration in a [2,3]-sigmatropic ether rearrangement. The simple anion omits metal coordination.",
+      "checked": null
+    },
+    "flow-benzilic": {
+      "title": "Named reactions under mechanochemical conditions, §8.7",
+      "publisher": "Chemical Reviews",
+      "url": "https://doi.org/10.1021/acs.chemrev.5c00882",
+      "scope": "§8.7, hydroxide addition, aryl migration and proton transfer in the benzilic rearrangement.",
+      "checked": null
+    },
+    "flow-sulfolene2": {
+      "title": "Cheletropic reaction (C01014)",
+      "publisher": "IUPAC Gold Book",
+      "url": "https://goldbook.iupac.org/terms/view/C01014",
+      "scope": "IUPAC definition and sulfur dioxide–butadiene example. The definition supports topology, without assigning a microscopic pathway.",
+      "checked": null
+    },
+    "flow-beta2": {
+      "title": "Radical chemistry of t-butoxide, slide 5",
+      "publisher": "Princeton University, MacMillan Group",
+      "url": "https://macmillan.princeton.edu/wp-content/uploads/Radical-chemistry-of-t-butoxide-unlayered.pdf#page=5",
+      "scope": "The competition between β-scission and hydrogen abstraction by tert-butoxyl radicals.",
+      "checked": null
+    },
+    "flow-dispro2": {
+      "title": "Rates of disproportionation and recombination of ethyl radicals",
+      "publisher": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/ja00159a020",
+      "scope": "Ethyl radical disproportionation and combination as competing branches. No kinetic numbers are imported.",
+      "checked": null
+    },
+    "flow-thiol": {
+      "title": "Radical addition to unsaturated bonds, thiol–ene chemistry",
+      "publisher": "ACS GCI Pharmaceutical Roundtable",
+      "url": "https://reagents.acsgcipr.org/reagent-guides/thioether-formation/list-of-reagents/radical-addition-to-unsaturated-bonds-thiol-ene-yne-reactions/",
+      "scope": "Radical thiol–ene addition and hydrogen transfer. Initiation and termination are excluded.",
+      "checked": null
+    },
+    "flow-pino": {
+      "title": "Electron transfer from dimethylanilines to the phthalimide-N-oxyl radical",
+      "publisher": "The Journal of Organic Chemistry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15960517/",
+      "scope": "The electron-transfer proposal in the kinetic study of dimethylaniline derivatives. The drawn ion pair stops before deprotonation and later chemistry.",
+      "checked": null
+    },
+    "flow-mbh": {
+      "title": "A case study of the mechanism of alcohol-mediated Morita–Baylis–Hillman reactions",
+      "publisher": "Journal of the American Chemical Society",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4379969/",
+      "scope": "Acid–base exchange and elimination in an alcohol-mediated MBH study. Its substrates differ from this simplified enone example.",
       "checked": null
     }
   },
@@ -20916,6 +21056,3725 @@
         "date": "2026-11-01",
         "scope": "Authored textbook mechanism and structured-graphics editorial checks; not experimental or quantum validation.",
         "researchNeeded": "External link reachability and microscopic pathway uniqueness are not assumed; see the mechanism and assignment boundaries."
+      }
+    },
+    {
+      "id": "carbonyl-hydration",
+      "name": "Carbonyl hydration",
+      "family": "Carbonyl reactions",
+      "equation": "CH₂O + H₂O ⇌ CH₂(OH)₂",
+      "conditions": "Aqueous, base-catalyzed equilibrium.",
+      "selectivity": "The hydrate fraction depends on carbonyl substitution and medium.",
+      "aliases": [
+        "Geminal diol formation",
+        "Methanediol formation"
+      ],
+      "summary": "The hydrate fraction depends on carbonyl substitution and medium.",
+      "scope": "The two HO groups come from different oxygens. Hydroxide returns as a species, with a different atom ID.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Make the second C–O bond",
+          "code": "1113",
+          "flow": "Hydroxide adds at carbon. The carbonyl π pair becomes a lone pair on the original oxygen.",
+          "orbital": "An oxygen lone pair donates into π*(C=O).",
+          "geometry": "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral.",
+          "equation": "CH₂=O + HO⁻ + H₂O → HOCH₂O⁻ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "An oxygen lone pair donates into π*(C=O).",
+            "Hydroxide adds at carbon. The carbonyl π pair becomes a lone pair on the original oxygen.",
+            "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/carbonyl-hydration-1.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=O + HO⁻ + H₂O",
+            "productStructure": "HOCH₂O⁻ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Hydroxide adds at carbon. The carbonyl π pair becomes a lone pair on the original oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Protonate the alkoxide",
+          "code": "1122",
+          "flow": "The alkoxide takes a proton from water, leaving hydroxide on the water oxygen.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The two oxygens of the geminal diol now share the same carbon.",
+          "equation": "HOCH₂O⁻ + H₂O → HOCH₂OH + HO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "The alkoxide takes a proton from water, leaving hydroxide on the water oxygen.",
+            "The two oxygens of the geminal diol now share the same carbon."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/carbonyl-hydration-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "HOCH₂O⁻ + H₂O",
+            "productStructure": "HOCH₂OH + HO⁻",
+            "electronMoves": [
+              [
+                [
+                  2
+                ],
+                [
+                  2,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  4,
+                  5
+                ],
+                [
+                  5
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The alkoxide takes a proton from water, leaving hydroxide on the water oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-hydrate"
+      ],
+      "referenceLocators": [
+        "Base-catalyzed hydration of aldehydes and ketones, including formaldehyde."
+      ],
+      "representativeSmiles": [
+        "C=O.[OH-].O",
+        "OCO.[OH-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The hydrate fraction depends on carbonyl substitution and medium."
+        ],
+        [
+          "Scope",
+          "The two HO groups come from different oxygens. Hydroxide returns as a species, with a different atom ID."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "The two HO groups come from different oxygens. Hydroxide returns as a species, with a different atom ID. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/carbonyl-hydration.svg",
+        "href": "mechanisms/v050/carbonyl-hydration.svg",
+        "alt": "Mapped steps of Carbonyl hydration",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₂O + H₂O ⇌ CH₂(OH)₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Carbonyl hydration?"
+      }
+    },
+    {
+      "id": "cyclic-hemiacetal",
+      "name": "Cyclic hemiacetal formation",
+      "family": "Carbonyl reactions",
+      "equation": "HO(CH₂)₃CHO ⇌ oxolan-2-ol",
+      "conditions": "Acid-catalyzed ring–chain equilibrium.",
+      "selectivity": "The tether permits a five-membered ring. The acetal stage would require further substitution.",
+      "aliases": [
+        "Lactol formation",
+        "Ring–chain equilibrium"
+      ],
+      "summary": "The tether permits a five-membered ring. The acetal stage would require further substitution.",
+      "scope": "Reversible cyclization of 4-hydroxybutanal. The drawing leaves the new stereocenter unspecified and stops at a hemiacetal.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Activate the aldehyde",
+          "code": "1122",
+          "flow": "The carbonyl oxygen accepts H from hydronium. The terminal alcohol stays neutral.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "An oxygen on each molecule aligns with the transferred H.",
+          "equation": "HO(CH₂)₃CHO + H₃O⁺ → HO(CH₂)₃CH=OH⁺ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "The carbonyl oxygen accepts H from hydronium. The terminal alcohol stays neutral.",
+            "An oxygen on each molecule aligns with the transferred H."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/cyclic-hemiacetal-1.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "HO(CH₂)₃CHO + H₃O⁺",
+            "productStructure": "HO(CH₂)₃CH=OH⁺ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  7
+                ],
+                [
+                  7,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  8,
+                  9
+                ],
+                [
+                  9
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The carbonyl oxygen accepts H from hydronium. The terminal alcohol stays neutral.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Close a five-membered ring",
+          "code": "1113",
+          "flow": "The tethered alcohol oxygen attacks the aldehyde carbon. The π pair returns to the protonated oxygen.",
+          "orbital": "The alcohol lone pair overlaps the activated carbonyl π* orbital.",
+          "geometry": "The chain folds. The attacking oxygen becomes the ring oxonium and the former carbonyl oxygen becomes OH.",
+          "equation": "HO(CH₂)₃CH=OH⁺ + H₂O → Protonated cyclic hemiacetal + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "The alcohol lone pair overlaps the activated carbonyl π* orbital.",
+            "The tethered alcohol oxygen attacks the aldehyde carbon. The π pair returns to the protonated oxygen.",
+            "The chain folds. The attacking oxygen becomes the ring oxonium and the former carbonyl oxygen becomes OH."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/cyclic-hemiacetal-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "HO(CH₂)₃CH=OH⁺ + H₂O",
+            "productStructure": "Protonated cyclic hemiacetal + H₂O",
+            "electronMoves": [
+              [
+                [
+                  1
+                ],
+                [
+                  1,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  7
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The tethered alcohol oxygen attacks the aldehyde carbon. The π pair returns to the protonated oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Release the catalyst",
+          "code": "1122",
+          "flow": "Water removes H from the ring oxygen, restoring a neutral hemiacetal and hydronium.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "Proton exchange leaves the five-membered ring intact.",
+          "equation": "Protonated cyclic hemiacetal + H₂O → Oxolan-2-ol + H₃O⁺",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "Water removes H from the ring oxygen, restoring a neutral hemiacetal and hydronium.",
+            "Proton exchange leaves the five-membered ring intact."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/cyclic-hemiacetal-3.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Protonated cyclic hemiacetal + H₂O",
+            "productStructure": "Oxolan-2-ol + H₃O⁺",
+            "electronMoves": [
+              [
+                [
+                  9
+                ],
+                [
+                  2,
+                  9
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Water removes H from the ring oxygen, restoring a neutral hemiacetal and hydronium.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-hemi2"
+      ],
+      "referenceLocators": [
+        "Five-membered hemiacetal from 4-hydroxybutanal, introductory example before sugar cyclization."
+      ],
+      "representativeSmiles": [
+        "OCCCC=O.[OH3+]",
+        "OC1CCCO1.[OH3+]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The tether permits a five-membered ring. The acetal stage would require further substitution."
+        ],
+        [
+          "Scope",
+          "Reversible cyclization of 4-hydroxybutanal. The drawing leaves the new stereocenter unspecified and stops at a hemiacetal."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Reversible cyclization of 4-hydroxybutanal. The drawing leaves the new stereocenter unspecified and stops at a hemiacetal. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/cyclic-hemiacetal.svg",
+        "href": "mechanisms/v050/cyclic-hemiacetal.svg",
+        "alt": "Mapped steps of Cyclic hemiacetal formation",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "HO(CH₂)₃CHO ⇌ oxolan-2-ol",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Cyclic hemiacetal formation?"
+      }
+    },
+    {
+      "id": "keto-enol",
+      "name": "Base-catalyzed keto–enol tautomerization",
+      "family": "Enolate reactions",
+      "equation": "CH₃CHO ⇌ CH₂=CHOH",
+      "conditions": "Aqueous base, reversible proton exchange.",
+      "selectivity": "For acetaldehyde the keto form predominates. Enol formation exchanges a carbon-bound H for an O–H bond.",
+      "aliases": [
+        "Enolization",
+        "Vinyl alcohol formation"
+      ],
+      "summary": "For acetaldehyde the keto form predominates. Enol formation exchanges a carbon-bound H for an O–H bond.",
+      "scope": "One O-centered enolate contributor is drawn. Resonance is not an additional event. The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Form the enolate",
+          "code": "1122",
+          "flow": "Base removes an α-H. The C–H pair forms C=C as the carbonyl π pair shifts to oxygen.",
+          "orbital": "σ(C–H) donation is coupled to the adjacent carbonyl π system.",
+          "geometry": "The α-carbon becomes planar and joins a conjugated enolate.",
+          "equation": "CH₃CHO + HO⁻ → CH₂=CH–O⁻ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "1122 tracks proton exchange. The same arrows also redistribute the adjacent π system.",
+          "why": [
+            "Paired-electron model",
+            "σ(C–H) donation is coupled to the adjacent carbonyl π system.",
+            "Base removes an α-H. The C–H pair forms C=C as the carbonyl π pair shifts to oxygen.",
+            "The α-carbon becomes planar and joins a conjugated enolate."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/keto-enol-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃CHO + HO⁻",
+            "productStructure": "CH₂=CH–O⁻ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  5
+                ],
+                [
+                  2,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Base removes an α-H. The C–H pair forms C=C as the carbonyl π pair shifts to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Protonate at oxygen",
+          "code": "1122",
+          "flow": "Enolate oxygen takes H from water, trapping the enol. Carbon protonation would return acetaldehyde.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The enol retains the newly formed C=C bond.",
+          "equation": "CH₂=CH–O⁻ + H₂O → CH₂=CHOH + HO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "Enolate oxygen takes H from water, trapping the enol. Carbon protonation would return acetaldehyde.",
+            "The enol retains the newly formed C=C bond."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/keto-enol-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=CH–O⁻ + H₂O",
+            "productStructure": "CH₂=CHOH + HO⁻",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  5
+                ],
+                [
+                  5
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Enolate oxygen takes H from water, trapping the enol. Carbon protonation would return acetaldehyde.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-enol"
+      ],
+      "referenceLocators": [
+        "Base-catalyzed enol formation through an enolate."
+      ],
+      "representativeSmiles": [
+        "CC=O.[OH-]",
+        "C=CO.[OH-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "For acetaldehyde the keto form predominates. Enol formation exchanges a carbon-bound H for an O–H bond."
+        ],
+        [
+          "Scope",
+          "One O-centered enolate contributor is drawn. Resonance is not an additional event. The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "One O-centered enolate contributor is drawn. Resonance is not an additional event. The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/keto-enol.svg",
+        "href": "mechanisms/v050/keto-enol.svg",
+        "alt": "Mapped steps of Base-catalyzed keto–enol tautomerization",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃CHO ⇌ CH₂=CHOH",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Base-catalyzed keto–enol tautomerization?"
+      }
+    },
+    {
+      "id": "mannich",
+      "name": "Mannich aminoalkylation",
+      "family": "Carbon–carbon bond formation",
+      "equation": "CH₃C(OH)=CH₂ + CH₂=N⁺Me₂ → CH₃COCH₂CH₂NH⁺Me₂",
+      "conditions": "Enol capture of an iminium ion in a protic medium. Me denotes methyl.",
+      "selectivity": "The iminium carbon becomes the carbon attached to nitrogen in a β-amino ketone.",
+      "aliases": [
+        "Mannich reaction"
+      ],
+      "summary": "The iminium carbon becomes the carbon attached to nitrogen in a β-amino ketone.",
+      "scope": "Starts with the acetone enol and a preformed dimethyliminium ion. The amine and its counterion equilibria are outside the drawing.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Connect enol and iminium",
+          "code": "1133",
+          "flow": "The enol π pair bonds to the iminium carbon. Oxygen rebuilds C=O and the C=N pair returns to nitrogen.",
+          "orbital": "Enol π donation into iminium π* couples two π systems.",
+          "geometry": "The new bond joins the enol α-carbon to the iminium carbon, which becomes tetrahedral.",
+          "equation": "CH₃C(OH)=CH₂ + CH₂=N⁺(CH₃)₂ → CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "1133 describes the coupled enol and iminium π changes. A single-center addition label would omit the donor-side reorganization.",
+          "why": [
+            "Paired-electron model",
+            "Enol π donation into iminium π* couples two π systems.",
+            "The enol π pair bonds to the iminium carbon. Oxygen rebuilds C=O and the C=N pair returns to nitrogen.",
+            "The new bond joins the enol α-carbon to the iminium carbon, which becomes tetrahedral."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/mannich-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C(OH)=CH₂ + CH₂=N⁺(CH₃)₂",
+            "productStructure": "CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂",
+            "electronMoves": [
+              [
+                [
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  7
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The enol π pair bonds to the iminium carbon. Oxygen rebuilds C=O and the C=N pair returns to nitrogen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Transfer the proton to nitrogen",
+          "code": "1122",
+          "flow": "In the net relay, the amine accepts the excess proton from the oxonium. The product is an ammonium ion.",
+          "orbital": "Amine basicity and oxonium acidity favor the displayed protonation pattern.",
+          "geometry": "Solvent can bridge the heteroatoms. The two arrows summarize the net exchange.",
+          "equation": "CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂ → CH₃COCH₂CH₂NH⁺(CH₃)₂",
+          "eventKind": "grouped-stage",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Grouped proton relay. 1122 records its net bond exchange without specifying individual solvent steps.",
+          "why": [
+            "Paired-electron model",
+            "Amine basicity and oxonium acidity favor the displayed protonation pattern.",
+            "In the net relay, the amine accepts the excess proton from the oxonium. The product is an ammonium ion.",
+            "Solvent can bridge the heteroatoms. The two arrows summarize the net exchange."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/mannich-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C(=OH⁺)CH₂CH₂N(CH₃)₂",
+            "productStructure": "CH₃COCH₂CH₂NH⁺(CH₃)₂",
+            "electronMoves": [
+              [
+                [
+                  7
+                ],
+                [
+                  4,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  3
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "In the net relay, the amine accepts the excess proton from the oxonium. The product is an ammonium ion.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-mannich"
+      ],
+      "referenceLocators": [
+        "Enol addition to an iminium electrophile. The drawing isolates the C–C-forming part and net proton transfer."
+      ],
+      "representativeSmiles": [
+        "CC(O)=C.C=[N+](C)C",
+        "CC(=O)CC[NH+](C)C"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The iminium carbon becomes the carbon attached to nitrogen in a β-amino ketone."
+        ],
+        [
+          "Scope",
+          "Starts with the acetone enol and a preformed dimethyliminium ion. The amine and its counterion equilibria are outside the drawing."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Starts with the acetone enol and a preformed dimethyliminium ion. The amine and its counterion equilibria are outside the drawing. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/mannich.svg",
+        "href": "mechanisms/v050/mannich.svg",
+        "alt": "Mapped steps of Mannich aminoalkylation",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃C(OH)=CH₂ + CH₂=N⁺Me₂ → CH₃COCH₂CH₂NH⁺Me₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Mannich aminoalkylation?"
+      }
+    },
+    {
+      "id": "henry",
+      "name": "Henry nitroaldol addition",
+      "family": "Carbon–carbon bond formation",
+      "equation": "CH₃NO₂ + CH₂O ⇌ HOCH₂CH₂NO₂",
+      "conditions": "Reversible base-catalyzed nitroaldol model.",
+      "selectivity": "Carbon attack gives a β-nitro alcohol. Further dehydration is a separate transformation.",
+      "aliases": [
+        "Henry reaction",
+        "Nitroaldol reaction"
+      ],
+      "summary": "Carbon attack gives a β-nitro alcohol. Further dehydration is a separate transformation.",
+      "scope": "A minimal nitromethane–formaldehyde model. Nitrogen remains positive in every displayed nitro contributor. Catalyst-specific stereocontrol and dehydration are omitted.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Generate a nitronate",
+          "code": "1122",
+          "flow": "Base removes an α-H. The C–H pair forms C=N as one N=O pair shifts to oxygen.",
+          "orbital": "The anion delocalizes over C, N and O. The O,O depiction keeps nitrogen at an octet.",
+          "geometry": "The carbon adjacent to nitrogen becomes planar.",
+          "equation": "CH₃NO₂ + HO⁻ + CH₂O → CH₂=N⁺(O⁻)₂ + H₂O + CH₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "1122 follows proton exchange. The nitronate contributors are alternative drawings of one ion.",
+          "why": [
+            "Paired-electron model",
+            "The anion delocalizes over C, N and O. The O,O depiction keeps nitrogen at an octet.",
+            "Base removes an α-H. The C–H pair forms C=N as one N=O pair shifts to oxygen.",
+            "The carbon adjacent to nitrogen becomes planar."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/henry-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃NO₂ + HO⁻ + CH₂O",
+            "productStructure": "CH₂=N⁺(O⁻)₂ + H₂O + CH₂O",
+            "electronMoves": [
+              [
+                [
+                  6
+                ],
+                [
+                  2,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Base removes an α-H. The C–H pair forms C=N as one N=O pair shifts to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Add from carbon",
+          "code": "1133",
+          "flow": "An oxygen lone pair restores N=O. The C=N pair makes C–C and the aldehyde π pair goes to oxygen.",
+          "orbital": "The nitronate carbon participates in donor overlap with carbonyl π*.",
+          "geometry": "The two reacting carbons become tetrahedral and the original carbonyl oxygen carries the new negative charge.",
+          "equation": "CH₂=N⁺(O⁻)₂ + H₂O + CH₂O → ⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "This contributor shows a coupled π redistribution. A C-centered nitronate drawing emphasizes ordinary carbonyl addition instead.",
+          "why": [
+            "Paired-electron model",
+            "The nitronate carbon participates in donor overlap with carbonyl π*.",
+            "An oxygen lone pair restores N=O. The C=N pair makes C–C and the aldehyde π pair goes to oxygen.",
+            "The two reacting carbons become tetrahedral and the original carbonyl oxygen carries the new negative charge."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/henry-2.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=N⁺(O⁻)₂ + H₂O + CH₂O",
+            "productStructure": "⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  3
+                ],
+                [
+                  1,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  7,
+                  8
+                ],
+                [
+                  8
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "An oxygen lone pair restores N=O. The C=N pair makes C–C and the aldehyde π pair goes to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Protonate the nitroalkoxide",
+          "code": "1122",
+          "flow": "Water protonates the alkoxide to give the β-nitro alcohol and regenerate hydroxide.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The nitro group keeps its internal charge separation.",
+          "equation": "⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O → HOCH₂CH₂N⁺(=O)O⁻ + HO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "Water protonates the alkoxide to give the β-nitro alcohol and regenerate hydroxide.",
+            "The nitro group keeps its internal charge separation."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/henry-3.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "⁻OCH₂CH₂N⁺(=O)O⁻ + H₂O",
+            "productStructure": "HOCH₂CH₂N⁺(=O)O⁻ + HO⁻",
+            "electronMoves": [
+              [
+                [
+                  8
+                ],
+                [
+                  2,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  6
+                ],
+                [
+                  6
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Water protonates the alkoxide to give the β-nitro alcohol and regenerate hydroxide.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-henry2"
+      ],
+      "referenceLocators": [
+        "Nitroalkane deprotonation and C–C addition to aldehydes. The cited catalyst and substrate series differ from this minimal model."
+      ],
+      "representativeSmiles": [
+        "C[N+](=O)[O-].C=O.[OH-]",
+        "OCC[N+](=O)[O-].[OH-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "Carbon attack gives a β-nitro alcohol. Further dehydration is a separate transformation."
+        ],
+        [
+          "Scope",
+          "A minimal nitromethane–formaldehyde model. Nitrogen remains positive in every displayed nitro contributor. Catalyst-specific stereocontrol and dehydration are omitted."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "A minimal nitromethane–formaldehyde model. Nitrogen remains positive in every displayed nitro contributor. Catalyst-specific stereocontrol and dehydration are omitted. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/henry.svg",
+        "href": "mechanisms/v050/henry.svg",
+        "alt": "Mapped steps of Henry nitroaldol addition",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃NO₂ + CH₂O ⇌ HOCH₂CH₂NO₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Henry nitroaldol addition?"
+      }
+    },
+    {
+      "id": "darzens",
+      "name": "Darzens condensation",
+      "family": "Carbon–carbon bond formation",
+      "equation": "CH₃OC(O⁻)=CHCl + CH₂O → methyl glycidate + Cl⁻",
+      "conditions": "Preformed α-halo ester enolate and aldehyde.",
+      "selectivity": "The adjacent leaving group permits ring closure after the addition.",
+      "aliases": [
+        "Glycidic ester condensation"
+      ],
+      "summary": "The adjacent leaving group permits ring closure after the addition.",
+      "scope": "The starting species is a methyl chloroacetate enolate. Its generation and counterion are omitted. The epoxide oxygen came from the aldehyde.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Combine the enolate and carbonyl",
+          "code": "1133",
+          "flow": "The enolate oxygen reforms the ester C=O. Its π pair bonds to formaldehyde, whose π pair moves to oxygen.",
+          "orbital": "A conjugated enolate donor overlaps the aldehyde π* orbital.",
+          "geometry": "Addition puts an alkoxide next to a carbon bearing chlorine.",
+          "equation": "CH₃OC(O⁻)=CHCl + CH₂O → CH₃OC(=O)CH(Cl)CH₂O⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "1133 emphasizes reorganization of the O-centered enolate contributor and the aldehyde. The C-centered alternative looks like local addition.",
+          "why": [
+            "Paired-electron model",
+            "A conjugated enolate donor overlaps the aldehyde π* orbital.",
+            "The enolate oxygen reforms the ester C=O. Its π pair bonds to formaldehyde, whose π pair moves to oxygen.",
+            "Addition puts an alkoxide next to a carbon bearing chlorine."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/darzens-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃OC(O⁻)=CHCl + CH₂O",
+            "productStructure": "CH₃OC(=O)CH(Cl)CH₂O⁻",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  3,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  5
+                ],
+                [
+                  5,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  7,
+                  8
+                ],
+                [
+                  8
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The enolate oxygen reforms the ester C=O. Its π pair bonds to formaldehyde, whose π pair moves to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Expel chloride and close the epoxide",
+          "code": "1122",
+          "flow": "The new alkoxide attacks the neighboring α-carbon as the C–Cl bond pair leaves with chloride.",
+          "orbital": "A lone pair on the alkoxide overlaps σ*(C–Cl).",
+          "geometry": "Backside attack inverts the attacked center. The schematic omits absolute configuration.",
+          "equation": "CH₃OC(=O)CH(Cl)CH₂O⁻ → Methyl oxirane-2-carboxylate + Cl⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair on the alkoxide overlaps σ*(C–Cl).",
+            "The new alkoxide attacks the neighboring α-carbon as the C–Cl bond pair leaves with chloride.",
+            "Backside attack inverts the attacked center. The schematic omits absolute configuration."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/darzens-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃OC(=O)CH(Cl)CH₂O⁻",
+            "productStructure": "Methyl oxirane-2-carboxylate + Cl⁻",
+            "electronMoves": [
+              [
+                [
+                  8
+                ],
+                [
+                  5,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                [
+                  6
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The new alkoxide attacks the neighboring α-carbon as the C–Cl bond pair leaves with chloride.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-darzens"
+      ],
+      "referenceLocators": [
+        "Aldehyde capture by an α-halo ester enolate followed by epoxide formation."
+      ],
+      "representativeSmiles": [
+        "COC([O-])=CCl.C=O",
+        "COC(=O)C1CO1.[Cl-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The adjacent leaving group permits ring closure after the addition."
+        ],
+        [
+          "Scope",
+          "The starting species is a methyl chloroacetate enolate. Its generation and counterion are omitted. The epoxide oxygen came from the aldehyde."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "The starting species is a methyl chloroacetate enolate. Its generation and counterion are omitted. The epoxide oxygen came from the aldehyde. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/darzens.svg",
+        "href": "mechanisms/v050/darzens.svg",
+        "alt": "Mapped steps of Darzens condensation",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃OC(O⁻)=CHCl + CH₂O → methyl glycidate + Cl⁻",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Darzens condensation?"
+      }
+    },
+    {
+      "id": "sulfur-ylide",
+      "name": "Corey–Chaykovsky epoxidation",
+      "family": "Carbonyl reactions",
+      "equation": "(CH₃)₂S⁺CH₂⁻ + CH₂O → oxirane + (CH₃)₂S",
+      "conditions": "Preformed sulfonium ylide and a carbonyl group.",
+      "selectivity": "The carbonyl oxygen remains in the epoxide. A neutral sulfide leaves.",
+      "aliases": [
+        "Sulfur ylide epoxidation",
+        "Johnson–Corey–Chaykovsky reaction"
+      ],
+      "summary": "The carbonyl oxygen remains in the epoxide. A neutral sulfide leaves.",
+      "scope": "The ylide is drawn as a charge-separated contributor. A betaine is the intermediate in this teaching path. No reagent-generation sequence is implied.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Create a betaine",
+          "code": "1113",
+          "flow": "The ylide carbon makes a C–C bond. The carbonyl π pair shifts to oxygen and the positive sulfur stays attached.",
+          "orbital": "The ylide carbon lone pair donates into carbonyl π*.",
+          "geometry": "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral.",
+          "equation": "(CH₃)₂S⁺–CH₂⁻ + CH₂O → (CH₃)₂S⁺–CH₂–CH₂–O⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "The ylide carbon lone pair donates into carbonyl π*.",
+            "The ylide carbon makes a C–C bond. The carbonyl π pair shifts to oxygen and the positive sulfur stays attached.",
+            "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/sulfur-ylide-1.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "(CH₃)₂S⁺–CH₂⁻ + CH₂O",
+            "productStructure": "(CH₃)₂S⁺–CH₂–CH₂–O⁻",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                [
+                  6
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The ylide carbon makes a C–C bond. The carbonyl π pair shifts to oxygen and the positive sulfur stays attached.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Displace the sulfide",
+          "code": "1122",
+          "flow": "The alkoxide attacks the former ylide carbon. The C–S pair returns to sulfur, releasing neutral dimethyl sulfide.",
+          "orbital": "An alkoxide lone pair overlaps σ*(C–S).",
+          "geometry": "A reactive rotamer aligns oxygen behind the C–S bond. The new ring contains both carbon atoms.",
+          "equation": "(CH₃)₂S⁺–CH₂–CH₂–O⁻ → (CH₃)₂S + oxirane",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "An alkoxide lone pair overlaps σ*(C–S).",
+            "The alkoxide attacks the former ylide carbon. The C–S pair returns to sulfur, releasing neutral dimethyl sulfide.",
+            "A reactive rotamer aligns oxygen behind the C–S bond. The new ring contains both carbon atoms."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/sulfur-ylide-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "(CH₃)₂S⁺–CH₂–CH₂–O⁻",
+            "productStructure": "(CH₃)₂S + oxirane",
+            "electronMoves": [
+              [
+                [
+                  6
+                ],
+                [
+                  4,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  2
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The alkoxide attacks the former ylide carbon. The C–S pair returns to sulfur, releasing neutral dimethyl sulfide.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-sylide"
+      ],
+      "referenceLocators": [
+        "Sulfonium ylide addition and betaine closure. This is a small illustrative substrate."
+      ],
+      "representativeSmiles": [
+        "C[S+](C)[CH2-].C=O",
+        "C1CO1.CSC"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The carbonyl oxygen remains in the epoxide. A neutral sulfide leaves."
+        ],
+        [
+          "Scope",
+          "The ylide is drawn as a charge-separated contributor. A betaine is the intermediate in this teaching path. No reagent-generation sequence is implied."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "The ylide is drawn as a charge-separated contributor. A betaine is the intermediate in this teaching path. No reagent-generation sequence is implied. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/sulfur-ylide.svg",
+        "href": "mechanisms/v050/sulfur-ylide.svg",
+        "alt": "Mapped steps of Corey–Chaykovsky epoxidation",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "(CH₃)₂S⁺CH₂⁻ + CH₂O → oxirane + (CH₃)₂S",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Corey–Chaykovsky epoxidation?"
+      }
+    },
+    {
+      "id": "nitrile-hydration",
+      "name": "Nitrile hydration to an amide",
+      "family": "Carboxylic acid derivatives",
+      "equation": "CH₃C≡N + H₂O → CH₃CONH₂",
+      "conditions": "Aqueous base model, stopped at the amide.",
+      "selectivity": "Both the nitrile carbon and nitrogen remain in the amide.",
+      "aliases": [
+        "First stage of nitrile hydrolysis"
+      ],
+      "summary": "Both the nitrile carbon and nitrogen remain in the amide.",
+      "scope": "Only the hydration portion of nitrile hydrolysis is shown. Continuing hydrolysis can consume the amide. The two solvent exchanges model tautomerization.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Add hydroxide to a nitrile",
+          "code": null,
+          "flow": "Hydroxide adds at the nitrile carbon. One C≡N π pair shifts to nitrogen, leaving C=N.",
+          "orbital": "Oxygen donates into one nitrile π* component.",
+          "geometry": "The linear nitrile carbon becomes trigonal.",
+          "equation": "CH₃C≡N + HO⁻ + H₂O → CH₃C(OH)=N⁻ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "unassigned-boundary",
+          "assignmentNote": "The 1113 definition assumes a planar–tetrahedral change. A linear–trigonal addition falls outside that definition.",
+          "why": [
+            "Paired-electron model",
+            "Oxygen donates into one nitrile π* component.",
+            "Hydroxide adds at the nitrile carbon. One C≡N π pair shifts to nitrogen, leaving C=N.",
+            "The linear nitrile carbon becomes trigonal."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/nitrile-hydration-1.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C≡N + HO⁻ + H₂O",
+            "productStructure": "CH₃C(OH)=N⁻ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  2,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Hydroxide adds at the nitrile carbon. One C≡N π pair shifts to nitrogen, leaving C=N.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Make an imidic acid",
+          "code": "1122",
+          "flow": "The anionic nitrogen accepts a proton from water and releases hydroxide.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The protonated nitrogen retains the C=N bond.",
+          "equation": "CH₃C(OH)=N⁻ + H₂O → CH₃C(OH)=NH + HO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "The anionic nitrogen accepts a proton from water and releases hydroxide.",
+            "The protonated nitrogen retains the C=N bond."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/nitrile-hydration-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C(OH)=N⁻ + H₂O",
+            "productStructure": "CH₃C(OH)=NH + HO⁻",
+            "electronMoves": [
+              [
+                [
+                  3
+                ],
+                [
+                  3,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  7
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The anionic nitrogen accepts a proton from water and releases hydroxide.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Move the π bond to oxygen",
+          "code": "1122",
+          "flow": "Base removes the O–H proton. That pair forms C=O while the C=N pair goes to nitrogen.",
+          "orbital": "The oxygen and nitrogen share a conjugated amidate π system.",
+          "geometry": "The carbon remains trigonal. An N-centered anion is drawn to show the next protonation.",
+          "equation": "CH₃C(OH)=NH + HO⁻ → CH₃C(=O)NH⁻ + H₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "1122 tracks proton exchange. The same arrows also redistribute the adjacent π system.",
+          "why": [
+            "Paired-electron model",
+            "The oxygen and nitrogen share a conjugated amidate π system.",
+            "Base removes the O–H proton. That pair forms C=O while the C=N pair goes to nitrogen.",
+            "The carbon remains trigonal. An N-centered anion is drawn to show the next protonation."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/nitrile-hydration-3.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C(OH)=NH + HO⁻",
+            "productStructure": "CH₃C(=O)NH⁻ + H₂O",
+            "electronMoves": [
+              [
+                [
+                  7
+                ],
+                [
+                  5,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  4,
+                  5
+                ],
+                [
+                  2,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Base removes the O–H proton. That pair forms C=O while the C=N pair goes to nitrogen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Protonate the amidate",
+          "code": "1122",
+          "flow": "Nitrogen takes a second H from water, furnishing the amide and returning hydroxide.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The amide retains a planar conjugated C–N unit.",
+          "equation": "CH₃C(=O)NH⁻ + H₂O → CH₃CONH₂ + HO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "The drawing picks one proton for bookkeeping. Solvent can relay protons and scramble their identities.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "Nitrogen takes a second H from water, furnishing the amide and returning hydroxide.",
+            "The amide retains a planar conjugated C–N unit."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/nitrile-hydration-4.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃C(=O)NH⁻ + H₂O",
+            "productStructure": "CH₃CONH₂ + HO⁻",
+            "electronMoves": [
+              [
+                [
+                  3
+                ],
+                [
+                  3,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  5,
+                  7
+                ],
+                [
+                  7
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Nitrogen takes a second H from water, furnishing the amide and returning hydroxide.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-nitrile"
+      ],
+      "referenceLocators": [
+        "Hydroxide attack on nitriles, imidic acid tautomerization and further hydrolysis."
+      ],
+      "representativeSmiles": [
+        "CC#N.[OH-].O",
+        "CC(N)=O.[OH-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "Both the nitrile carbon and nitrogen remain in the amide."
+        ],
+        [
+          "Scope",
+          "Only the hydration portion of nitrile hydrolysis is shown. Continuing hydrolysis can consume the amide. The two solvent exchanges model tautomerization."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Only the hydration portion of nitrile hydrolysis is shown. Continuing hydrolysis can consume the amide. The two solvent exchanges model tautomerization. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/nitrile-hydration.svg",
+        "href": "mechanisms/v050/nitrile-hydration.svg",
+        "alt": "Mapped steps of Nitrile hydration to an amide",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃C≡N + H₂O → CH₃CONH₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Nitrile hydration to an amide?"
+      }
+    },
+    {
+      "id": "allylic-sn2-prime",
+      "name": "Allylic SN2′ substitution",
+      "family": "Substitution reactions",
+      "equation": "CH₂=CHCH(Cl)CH₃ + HS⁻ → HSCH₂CH=CHCH₃ + Cl⁻",
+      "conditions": "An allylic electrophile and a sulfur nucleophile.",
+      "selectivity": "The entering group and the leaving group occupy different carbons of the allyl unit.",
+      "aliases": [
+        "SN2 prime",
+        "SN2'",
+        "Allylic transposition"
+      ],
+      "summary": "The entering group and the leaving group occupy different carbons of the allyl unit.",
+      "scope": "The concerted SN2′ branch is shown for a secondary allylic chloride. Direct substitution and ionization are competing models.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Replace across the allyl system",
+          "code": "1133",
+          "flow": "Sulfur attacks the far end of the allyl group. The π bond shifts by one position as chloride takes the C–Cl pair.",
+          "orbital": "Sulfur donation couples to the allylic π system and the breaking C–Cl bond.",
+          "geometry": "The allylic framework must permit overlap at both ends. No particular syn or anti trajectory or alkene geometry is specified.",
+          "equation": "CH₂=CHCH(Cl)CH₃ + HS⁻ → HSCH₂CH=CHCH₃ + Cl⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "1133 records the coupled shift. Direct SN2 at the chlorine-bearing carbon would instead leave the alkene in place.",
+          "why": [
+            "Paired-electron model",
+            "Sulfur donation couples to the allylic π system and the breaking C–Cl bond.",
+            "Sulfur attacks the far end of the allyl group. The π bond shifts by one position as chloride takes the C–Cl pair.",
+            "The allylic framework must permit overlap at both ends. No particular syn or anti trajectory or alkene geometry is specified."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/allylic-sn2-prime-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=CHCH(Cl)CH₃ + HS⁻",
+            "productStructure": "HSCH₂CH=CHCH₃ + Cl⁻",
+            "electronMoves": [
+              [
+                [
+                  6
+                ],
+                [
+                  1,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Sulfur attacks the far end of the allyl group. The π bond shifts by one position as chloride takes the C–Cl pair.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-sn2prime"
+      ],
+      "referenceLocators": [
+        "Conjugate substitution of a secondary allylic chloride by hydrosulfide."
+      ],
+      "representativeSmiles": [
+        "C=CC(Cl)C.[SH-]",
+        "SCC=CC.[Cl-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The entering group and the leaving group occupy different carbons of the allyl unit."
+        ],
+        [
+          "Scope",
+          "The concerted SN2′ branch is shown for a secondary allylic chloride. Direct substitution and ionization are competing models."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "The concerted SN2′ branch is shown for a secondary allylic chloride. Direct substitution and ionization are competing models. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/allylic-sn2-prime.svg",
+        "href": "mechanisms/v050/allylic-sn2-prime.svg",
+        "alt": "Mapped steps of Allylic SN2′ substitution",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₂=CHCH(Cl)CH₃ + HS⁻ → HSCH₂CH=CHCH₃ + Cl⁻",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Allylic SN2′ substitution?"
+      }
+    },
+    {
+      "id": "cope-elimination",
+      "name": "Cope elimination",
+      "family": "Elimination reactions",
+      "equation": "CH₃CH₂N⁺(CH₃)₂O⁻ → CH₂=CH₂ + (CH₃)₂NOH",
+      "conditions": "Thermal amine oxide elimination.",
+      "selectivity": "Only the ethyl group has a β-H. Methyl groups remain on nitrogen.",
+      "aliases": [
+        "Amine oxide pyrolysis",
+        "Syn Ei elimination"
+      ],
+      "summary": "Only the ethyl group has a β-H. Methyl groups remain on nitrogen.",
+      "scope": "An intramolecular syn elimination from an amine oxide. Contrast the external base and usual anti geometry of E2.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Remove a syn β-H",
+          "code": "1133",
+          "flow": "Amine oxide oxygen takes a β-H. The C–H pair makes C=C and the C–N pair returns to nitrogen.",
+          "orbital": "An internal oxygen donor, the breaking C–H bond and the C–N acceptor reorganize together.",
+          "geometry": "A five-membered array places the β-H on the same side as the departing amine oxide group.",
+          "equation": "CH₃CH₂N⁺(CH₃)₂O⁻ → CH₂=CH₂ + (CH₃)₂NOH",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "1133 is a provisional polar reading of this syn Ei process. A cyclic transition geometry invites comparison with 1333. The code alone cannot settle the orbital description.",
+          "why": [
+            "Paired-electron model",
+            "An internal oxygen donor, the breaking C–H bond and the C–N acceptor reorganize together.",
+            "Amine oxide oxygen takes a β-H. The C–H pair makes C=C and the C–N pair returns to nitrogen.",
+            "A five-membered array places the β-H on the same side as the departing amine oxide group."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/cope-elimination-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃CH₂N⁺(CH₃)₂O⁻",
+            "productStructure": "CH₂=CH₂ + (CH₃)₂NOH",
+            "electronMoves": [
+              [
+                [
+                  1
+                ],
+                [
+                  1,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  5,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  5
+                ],
+                [
+                  2
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Amine oxide oxygen takes a β-H. The C–H pair makes C=C and the C–N pair returns to nitrogen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-cope"
+      ],
+      "referenceLocators": [
+        "Amine oxides and β-hydrogen transfer during Cope elimination."
+      ],
+      "representativeSmiles": [
+        "CC[N+](C)(C)[O-]",
+        "C=C.CN(C)O"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "Only the ethyl group has a β-H. Methyl groups remain on nitrogen."
+        ],
+        [
+          "Scope",
+          "An intramolecular syn elimination from an amine oxide. Contrast the external base and usual anti geometry of E2."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "An intramolecular syn elimination from an amine oxide. Contrast the external base and usual anti geometry of E2. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/cope-elimination.svg",
+        "href": "mechanisms/v050/cope-elimination.svg",
+        "alt": "Mapped steps of Cope elimination",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃CH₂N⁺(CH₃)₂O⁻ → CH₂=CH₂ + (CH₃)₂NOH",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Cope elimination?"
+      }
+    },
+    {
+      "id": "bromolactonization",
+      "name": "Bromolactonization",
+      "family": "Alkene reactions",
+      "equation": "4-Pentenoate + Br₂ → 5-(bromomethyl)oxolan-2-one + Br⁻",
+      "conditions": "Electrophilic addition to an alkenoate with intramolecular capture.",
+      "selectivity": "The carboxylate is both the tether and the nucleophile. Ring opening leaves bromine on the terminal carbon.",
+      "aliases": [
+        "Halolactonization"
+      ],
+      "summary": "The carboxylate is both the tether and the nucleophile. Ring opening leaves bromine on the terminal carbon.",
+      "scope": "A five-membered closure of 4-pentenoate through a discrete bromonium model. Substituents and environment can change ring size and the extent of bridging.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Bridge the alkene",
+          "code": "1133",
+          "flow": "The alkene donates to bromine as Br–Br breaks. A lone pair on the incoming bromine closes the bridge.",
+          "orbital": "Alkene π donation into σ*(Br–Br) couples to donation back from bromine.",
+          "geometry": "Both alkene carbons share a three-membered bromonium ring. The pendant carboxylate remains anionic.",
+          "equation": "CH₂=CH(CH₂)₂CO₂⁻ + Br₂ → Tethered bromonium carboxylate + Br⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "Alkene π donation into σ*(Br–Br) couples to donation back from bromine.",
+            "The alkene donates to bromine as Br–Br breaks. A lone pair on the incoming bromine closes the bridge.",
+            "Both alkene carbons share a three-membered bromonium ring. The pendant carboxylate remains anionic."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/bromolactonization-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=CH(CH₂)₂CO₂⁻ + Br₂",
+            "productStructure": "Tethered bromonium carboxylate + Br⁻",
+            "electronMoves": [
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  7,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  8
+                ],
+                [
+                  6,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  8,
+                  9
+                ],
+                [
+                  9
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The alkene donates to bromine as Br–Br breaks. A lone pair on the incoming bromine closes the bridge.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Capture from the tether",
+          "code": "1122",
+          "flow": "Carboxylate oxygen attacks the inner bromonium carbon. The C–Br pair on that carbon returns to bromine.",
+          "orbital": "The tethered oxygen donates into the opening C–Br antibonding coordinate.",
+          "geometry": "Backside opening makes a five-membered lactone and gives anti addition across the former double bond.",
+          "equation": "Tethered bromonium carboxylate + Br⁻ → 5-(Bromomethyl)oxolan-2-one + Br⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "The tethered oxygen donates into the opening C–Br antibonding coordinate.",
+            "Carboxylate oxygen attacks the inner bromonium carbon. The C–Br pair on that carbon returns to bromine.",
+            "Backside opening makes a five-membered lactone and gives anti addition across the former double bond."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/bromolactonization-2.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Tethered bromonium carboxylate + Br⁻",
+            "productStructure": "5-(Bromomethyl)oxolan-2-one + Br⁻",
+            "electronMoves": [
+              [
+                [
+                  1
+                ],
+                [
+                  1,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  8
+                ],
+                [
+                  8
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Carboxylate oxygen attacks the inner bromonium carbon. The C–Br pair on that carbon returns to bromine.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-halogood"
+      ],
+      "referenceLocators": [
+        "§3.1.2, halolactonization of pentenoic acids. The simple carboxylate illustrates the ring-closure logic."
+      ],
+      "representativeSmiles": [
+        "C=CCCC(=O)[O-].BrBr",
+        "O=C1CCC(CBr)O1.[Br-]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The carboxylate is both the tether and the nucleophile. Ring opening leaves bromine on the terminal carbon."
+        ],
+        [
+          "Scope",
+          "A five-membered closure of 4-pentenoate through a discrete bromonium model. Substituents and environment can change ring size and the extent of bridging."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "A five-membered closure of 4-pentenoate through a discrete bromonium model. Substituents and environment can change ring size and the extent of bridging. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/bromolactonization.svg",
+        "href": "mechanisms/v050/bromolactonization.svg",
+        "alt": "Mapped steps of Bromolactonization",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "4-Pentenoate + Br₂ → 5-(bromomethyl)oxolan-2-one + Br⁻",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Bromolactonization?"
+      }
+    },
+    {
+      "id": "hydrogen-shift-15",
+      "name": "Thermal [1,5] hydrogen shift",
+      "family": "Pericyclic reactions",
+      "equation": "1,3-Pentadiene ⇌ 1,3-pentadiene with H at the other end",
+      "conditions": "Ground-state six-electron pathway.",
+      "selectivity": "Hydrogen changes ends as both π bonds move. No free proton or hydride is released.",
+      "aliases": [
+        "[1,5]-Sigmatropic hydrogen migration",
+        "1,5-H shift"
+      ],
+      "summary": "Hydrogen changes ends as both π bonds move. No free proton or hydride is released.",
+      "scope": "Atom IDs reveal a degenerate [1,5] shift in 1,3-pentadiene. Both ends describe the same constitution. The drawing follows H, without asserting an isotope experiment.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Carry H across five carbons",
+          "code": "1333",
+          "flow": "The remote diene end bonds to H. The second π pair shifts inward and the old C–H pair becomes the other π bond.",
+          "orbital": "Two π pairs and one σ pair participate in a cyclic six-electron rearrangement.",
+          "geometry": "The transferring H stays on the same face of the folded pentadienyl framework in a thermal suprafacial shift.",
+          "equation": "CH₂=CH–CH=CH–CH₂–H → H–CH₂–CH=CH–CH=CH₂",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "Two π pairs and one σ pair participate in a cyclic six-electron rearrangement.",
+            "The remote diene end bonds to H. The second π pair shifts inward and the old C–H pair becomes the other π bond.",
+            "The transferring H stays on the same face of the folded pentadienyl framework in a thermal suprafacial shift."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/hydrogen-shift-15-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=CH–CH=CH–CH₂–H",
+            "productStructure": "H–CH₂–CH=CH–CH=CH₂",
+            "electronMoves": [
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                [
+                  4,
+                  5
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The remote diene end bonds to H. The second π pair shifts inward and the old C–H pair becomes the other π bond.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-hydrogenshift"
+      ],
+      "referenceLocators": [
+        "Thermal suprafacial [1,5] hydrogen shifts. A parent diene isolates atom reassignment."
+      ],
+      "representativeSmiles": [
+        "C=CC=CC",
+        "CC=CC=C"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "Hydrogen changes ends as both π bonds move. No free proton or hydride is released."
+        ],
+        [
+          "Scope",
+          "Atom IDs reveal a degenerate [1,5] shift in 1,3-pentadiene. Both ends describe the same constitution. The drawing follows H, without asserting an isotope experiment."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Atom IDs reveal a degenerate [1,5] shift in 1,3-pentadiene. Both ends describe the same constitution. The drawing follows H, without asserting an isotope experiment. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/hydrogen-shift-15.svg",
+        "href": "mechanisms/v050/hydrogen-shift-15.svg",
+        "alt": "Mapped steps of Thermal [1,5] hydrogen shift",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "1,3-Pentadiene ⇌ 1,3-pentadiene with H at the other end",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Thermal [1,5] hydrogen shift?"
+      }
+    },
+    {
+      "id": "wittig-23",
+      "name": "[2,3]-Wittig rearrangement",
+      "family": "Pericyclic reactions",
+      "equation": "⁻CH₂OCH₂CH=CH₂ → ⁻OCH₂CH₂CH=CH₂",
+      "conditions": "Anionic sigmatropic model of an allylic ether.",
+      "selectivity": "The new C–C bond links the α-oxy carbon to the remote allyl terminus.",
+      "aliases": [
+        "2,3 Wittig rearrangement of an allyl ether"
+      ],
+      "summary": "The new C–C bond links the α-oxy carbon to the remote allyl terminus.",
+      "scope": "Preformed α-oxy carbanion with its counterion omitted. Protonation would furnish a homoallylic alcohol. [1,2] migration can compete.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Rearrange an allylic ether anion",
+          "code": "1333",
+          "flow": "The carbanion bonds to the far allylic carbon. The alkene shifts and the original allyl–oxygen pair returns to oxygen.",
+          "orbital": "A carbanion pair, an allylic π pair and a C–O σ pair form the six-electron array.",
+          "geometry": "The five-atom array must fold to bring its ends together. The alkoxide retains the original O–carbanion linkage.",
+          "equation": "⁻CH₂–O–CH₂–CH=CH₂ → ⁻O–CH₂–CH₂–CH=CH₂",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A carbanion pair, an allylic π pair and a C–O σ pair form the six-electron array.",
+            "The carbanion bonds to the far allylic carbon. The alkene shifts and the original allyl–oxygen pair returns to oxygen.",
+            "The five-atom array must fold to bring its ends together. The alkoxide retains the original O–carbanion linkage."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/wittig-23-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "⁻CH₂–O–CH₂–CH=CH₂",
+            "productStructure": "⁻O–CH₂–CH₂–CH=CH₂",
+            "electronMoves": [
+              [
+                [
+                  1
+                ],
+                [
+                  1,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  4,
+                  5
+                ],
+                [
+                  3,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  2
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The carbanion bonds to the far allylic carbon. The alkene shifts and the original allyl–oxygen pair returns to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-wittig2"
+      ],
+      "referenceLocators": [
+        "Oxycarbanion migration in a [2,3]-sigmatropic ether rearrangement. The simple anion omits metal coordination."
+      ],
+      "representativeSmiles": [
+        "[CH2-]OCC=C",
+        "[O-]CCC=C"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The new C–C bond links the α-oxy carbon to the remote allyl terminus."
+        ],
+        [
+          "Scope",
+          "Preformed α-oxy carbanion with its counterion omitted. Protonation would furnish a homoallylic alcohol. [1,2] migration can compete."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Preformed α-oxy carbanion with its counterion omitted. Protonation would furnish a homoallylic alcohol. [1,2] migration can compete. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/wittig-23.svg",
+        "href": "mechanisms/v050/wittig-23.svg",
+        "alt": "Mapped steps of [2,3]-Wittig rearrangement",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "⁻CH₂OCH₂CH=CH₂ → ⁻OCH₂CH₂CH=CH₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of [2,3]-Wittig rearrangement?"
+      }
+    },
+    {
+      "id": "benzilic-rearrangement",
+      "name": "Benzilic acid rearrangement",
+      "family": "Rearrangements",
+      "equation": "PhCOCOPh + HO⁻ → Ph₂C(OH)CO₂⁻",
+      "conditions": "An α-diketone in a basic medium. Ph denotes phenyl.",
+      "selectivity": "The adjacent carbonyl accepts a migrating group, leaving a carboxylate and an alcohol.",
+      "aliases": [
+        "Benzil–benzilate rearrangement"
+      ],
+      "summary": "The adjacent carbonyl accepts a migrating group, leaving a carboxylate and an alcohol.",
+      "scope": "Ph labels an intact C₆H₅ group. The two phenyl groups have separate IDs. This base-phase sequence ends at benzilate, before any acid work-up.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Add hydroxide to benzil",
+          "code": "1113",
+          "flow": "Hydroxide attacks one ketone carbon. The carbonyl oxygen becomes an alkoxide.",
+          "orbital": "Hydroxide donates into one of the two carbonyl π* orbitals.",
+          "geometry": "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral.",
+          "equation": "PhCOCOPh + HO⁻ → PhC(O⁻)(OH)C(=O)Ph",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "Hydroxide donates into one of the two carbonyl π* orbitals.",
+            "Hydroxide attacks one ketone carbon. The carbonyl oxygen becomes an alkoxide.",
+            "The donor approaches a carbonyl face. The carbonyl carbon becomes tetrahedral."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/benzilic-rearrangement-1.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "PhCOCOPh + HO⁻",
+            "productStructure": "PhC(O⁻)(OH)C(=O)Ph",
+            "electronMoves": [
+              [
+                [
+                  7
+                ],
+                [
+                  2,
+                  7
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  3
+                ],
+                [
+                  3
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Hydroxide attacks one ketone carbon. The carbonyl oxygen becomes an alkoxide.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Migrate a phenyl group",
+          "code": "1133",
+          "flow": "The alkoxide rebuilds C=O as the attached phenyl group migrates with its bonding pair. The adjacent carbonyl π pair moves to oxygen.",
+          "orbital": "σ(C–Ph) donation into the adjacent carbonyl acceptor accompanies formation of the acid carbonyl.",
+          "geometry": "The two adjacent carbonyl-derived centers exchange planar and tetrahedral roles.",
+          "equation": "PhC(O⁻)(OH)C(=O)Ph → HOOC–C(O⁻)Ph₂",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "σ(C–Ph) donation into the adjacent carbonyl acceptor accompanies formation of the acid carbonyl.",
+            "The alkoxide rebuilds C=O as the attached phenyl group migrates with its bonding pair. The adjacent carbonyl π pair moves to oxygen.",
+            "The two adjacent carbonyl-derived centers exchange planar and tetrahedral roles."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/benzilic-rearrangement-2.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "PhC(O⁻)(OH)C(=O)Ph",
+            "productStructure": "HOOC–C(O⁻)Ph₂",
+            "electronMoves": [
+              [
+                [
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  1,
+                  4
+                ],
+                2
+              ],
+              [
+                [
+                  4,
+                  5
+                ],
+                [
+                  5
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The alkoxide rebuilds C=O as the attached phenyl group migrates with its bonding pair. The adjacent carbonyl π pair moves to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Form benzilate",
+          "code": "1122",
+          "flow": "The alkoxide is protonated at the expense of the carboxylic acid. The carboxylate bears the final negative charge.",
+          "orbital": "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+          "geometry": "The adjacent oxygen groups permit a direct or solvent-assisted proton exchange.",
+          "equation": "HOOC–C(O⁻)Ph₂ → ⁻OOC–C(OH)Ph₂",
+          "eventKind": "grouped-stage",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Grouped proton relay. The net proton exchange is shown without a solvent structure.",
+          "why": [
+            "Paired-electron model",
+            "A lone pair approaches H along the breaking X–H bond and overlaps σ*(X–H).",
+            "The alkoxide is protonated at the expense of the carboxylic acid. The carboxylate bears the final negative charge.",
+            "The adjacent oxygen groups permit a direct or solvent-assisted proton exchange."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/benzilic-rearrangement-3.svg",
+            "arrowCount": 2,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "HOOC–C(O⁻)Ph₂",
+            "productStructure": "⁻OOC–C(OH)Ph₂",
+            "electronMoves": [
+              [
+                [
+                  5
+                ],
+                [
+                  5,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  7,
+                  8
+                ],
+                [
+                  7
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The alkoxide is protonated at the expense of the carboxylic acid. The carboxylate bears the final negative charge.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-benzilic"
+      ],
+      "referenceLocators": [
+        "§8.7, hydroxide addition, aryl migration and proton transfer in the benzilic rearrangement."
+      ],
+      "representativeSmiles": [
+        "O=C(c1ccccc1)C(=O)c1ccccc1.[OH-]",
+        "O=C([O-])C(O)(c1ccccc1)c1ccccc1"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "The adjacent carbonyl accepts a migrating group, leaving a carboxylate and an alcohol."
+        ],
+        [
+          "Scope",
+          "Ph labels an intact C₆H₅ group. The two phenyl groups have separate IDs. This base-phase sequence ends at benzilate, before any acid work-up."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Ph labels an intact C₆H₅ group. The two phenyl groups have separate IDs. This base-phase sequence ends at benzilate, before any acid work-up. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/benzilic-rearrangement.svg",
+        "href": "mechanisms/v050/benzilic-rearrangement.svg",
+        "alt": "Mapped steps of Benzilic acid rearrangement",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "PhCOCOPh + HO⁻ → Ph₂C(OH)CO₂⁻",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Benzilic acid rearrangement?"
+      }
+    },
+    {
+      "id": "cheletropic-so2",
+      "name": "Cheletropic sulfur dioxide addition",
+      "family": "Pericyclic reactions",
+      "equation": "1,3-Butadiene + SO₂ ⇌ 3-sulfolene",
+      "conditions": "Reversible cheletropic addition model.",
+      "selectivity": "Both new σ bonds meet one atom. A Diels–Alder partner instead contributes two ring atoms.",
+      "aliases": [
+        "Sulfolene formation"
+      ],
+      "summary": "Both new σ bonds meet one atom. A Diels–Alder partner instead contributes two ring atoms.",
+      "scope": "An idealized cheletropic branch. S=O uses expanded-valence Lewis notation. The drawing does not decide whether extra SO₂ or other species assist an actual reaction.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Make two bonds to sulfur",
+          "code": "1333",
+          "flow": "A sulfur lone pair supplies one C–S bond. One diene π pair moves inward while the other supplies the second C–S bond.",
+          "orbital": "A diene π system interacts with donor and acceptor components at the same sulfur center in the cheletropic model.",
+          "geometry": "The diene folds s-cis so both termini can bond to the same sulfur atom.",
+          "equation": "CH₂=CH–CH=CH₂ + SO₂ → 3-Sulfolene",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Paired-electron model",
+            "A diene π system interacts with donor and acceptor components at the same sulfur center in the cheletropic model.",
+            "A sulfur lone pair supplies one C–S bond. One diene π pair moves inward while the other supplies the second C–S bond.",
+            "The diene folds s-cis so both termini can bond to the same sulfur atom."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/cheletropic-so2-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₂=CH–CH=CH₂ + SO₂",
+            "productStructure": "3-Sulfolene",
+            "electronMoves": [
+              [
+                [
+                  5
+                ],
+                [
+                  1,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                2
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "A sulfur lone pair supplies one C–S bond. One diene π pair moves inward while the other supplies the second C–S bond.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-sulfolene2"
+      ],
+      "referenceLocators": [
+        "IUPAC definition and sulfur dioxide–butadiene example. The definition supports topology, without assigning a microscopic pathway."
+      ],
+      "representativeSmiles": [
+        "C=CC=C.O=S=O",
+        "O=S1(=O)CC=CC1"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "Both new σ bonds meet one atom. A Diels–Alder partner instead contributes two ring atoms."
+        ],
+        [
+          "Scope",
+          "An idealized cheletropic branch. S=O uses expanded-valence Lewis notation. The drawing does not decide whether extra SO₂ or other species assist an actual reaction."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "An idealized cheletropic branch. S=O uses expanded-valence Lewis notation. The drawing does not decide whether extra SO₂ or other species assist an actual reaction. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/cheletropic-so2.svg",
+        "href": "mechanisms/v050/cheletropic-so2.svg",
+        "alt": "Mapped steps of Cheletropic sulfur dioxide addition",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "1,3-Butadiene + SO₂ ⇌ 3-sulfolene",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Cheletropic sulfur dioxide addition?"
+      }
+    },
+    {
+      "id": "alkoxy-scission",
+      "name": "Alkoxy radical β-scission",
+      "family": "Radical reactions",
+      "equation": "(CH₃)₃CO• → (CH₃)₂C=O + •CH₃",
+      "conditions": "A pre-existing oxygen-centered radical.",
+      "selectivity": "One C–C bond fragments to a carbon radical as a carbonyl forms.",
+      "aliases": [
+        "Alkoxyl radical fragmentation",
+        "tert-Butoxyl beta scission"
+      ],
+      "summary": "One C–C bond fragments to a carbon radical as a carbonyl forms.",
+      "scope": "An isolated β-scission event of a tert-butoxyl radical. Hydrogen-atom abstraction can compete. Radical generation is outside the model.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Fragment an alkoxy radical",
+          "code": null,
+          "flow": "The unpaired oxygen electron and one C–C electron form the carbonyl π bond. The other C–C electron stays on methyl.",
+          "orbital": "An oxygen singly occupied orbital aligns with the breaking C–C bond as the C=O π bond develops.",
+          "geometry": "The central carbon flattens and a methyl radical separates.",
+          "equation": "(CH₃)₃CO• → (CH₃)₂C=O + •CH₃",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "unassigned-boundary",
+          "assignmentNote": "2211 describes radical bond formation. The simultaneous fragmentation of a C–C bond and formation of a π bond has no precise entry in the existing codebook.",
+          "why": [
+            "Open-shell participants",
+            "An oxygen singly occupied orbital aligns with the breaking C–C bond as the C=O π bond develops.",
+            "The unpaired oxygen electron and one C–C electron form the carbonyl π bond. The other C–C electron stays on methyl.",
+            "The central carbon flattens and a methyl radical separates."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/alkoxy-scission-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "(CH₃)₃CO•",
+            "productStructure": "(CH₃)₂C=O + •CH₃",
+            "electronMoves": [
+              [
+                [
+                  5
+                ],
+                [
+                  2,
+                  5
+                ],
+                1
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  2,
+                  5
+                ],
+                1
+              ],
+              [
+                [
+                  2,
+                  4
+                ],
+                [
+                  4
+                ],
+                1
+              ]
+            ],
+            "reviewLegend": "The unpaired oxygen electron and one C–C electron form the carbonyl π bond. The other C–C electron stays on methyl.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-beta2"
+      ],
+      "referenceLocators": [
+        "The competition between β-scission and hydrogen abstraction by tert-butoxyl radicals."
+      ],
+      "representativeSmiles": [
+        "CC(C)(C)[O]",
+        "CC(=O)C.[CH3]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "One C–C bond fragments to a carbon radical as a carbonyl forms."
+        ],
+        [
+          "Scope",
+          "An isolated β-scission event of a tert-butoxyl radical. Hydrogen-atom abstraction can compete. Radical generation is outside the model."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "An isolated β-scission event of a tert-butoxyl radical. Hydrogen-atom abstraction can compete. Radical generation is outside the model. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/alkoxy-scission.svg",
+        "href": "mechanisms/v050/alkoxy-scission.svg",
+        "alt": "Mapped steps of Alkoxy radical β-scission",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "(CH₃)₃CO• → (CH₃)₂C=O + •CH₃",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Alkoxy radical β-scission?"
+      }
+    },
+    {
+      "id": "radical-disproportionation",
+      "name": "Radical disproportionation",
+      "family": "Radical reactions",
+      "equation": "2 CH₃CH₂• → CH₃CH₃ + CH₂=CH₂",
+      "conditions": "An encounter between two ethyl radicals.",
+      "selectivity": "One molecule gains H while the other loses H. Both radicals are consumed.",
+      "aliases": [
+        "Disproportionation termination"
+      ],
+      "summary": "One molecule gains H while the other loses H. Both radicals are consumed.",
+      "scope": "Two ethyl radicals give two closed-shell products in the spin-compatible channel. Radical combination to butane competes. No branching ratio is inferred.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Terminate by transferring H",
+          "code": "2222",
+          "flow": "One radical accepts H. The two electrons in the old C–H bond split, one completing the new C–H bond and one joining the other radical to make C=C.",
+          "orbital": "Two singly occupied orbitals combine with electrons from a breaking C–H σ bond.",
+          "geometry": "H transfer between radicals is coupled to flattening at the forming alkene.",
+          "equation": "CH₃CH₂• + H–CH₂CH₂• → CH₃CH₂–H + CH₂=CH₂",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "2222 emphasizes H-atom transfer. It does not describe the extra π bond or distinguish termination from propagation.",
+          "why": [
+            "Open-shell participants",
+            "Two singly occupied orbitals combine with electrons from a breaking C–H σ bond.",
+            "One radical accepts H. The two electrons in the old C–H bond split, one completing the new C–H bond and one joining the other radical to make C=C.",
+            "H transfer between radicals is coupled to flattening at the forming alkene."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/radical-disproportionation-1.svg",
+            "arrowCount": 4,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃CH₂• + H–CH₂CH₂•",
+            "productStructure": "CH₃CH₂–H + CH₂=CH₂",
+            "electronMoves": [
+              [
+                [
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                1
+              ],
+              [
+                [
+                  5
+                ],
+                [
+                  4,
+                  5
+                ],
+                1
+              ]
+            ],
+            "reviewLegend": "One radical accepts H. The two electrons in the old C–H bond split, one completing the new C–H bond and one joining the other radical to make C=C.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-dispro2"
+      ],
+      "referenceLocators": [
+        "Ethyl radical disproportionation and combination as competing branches. No kinetic numbers are imported."
+      ],
+      "representativeSmiles": [
+        "C[CH2].C[CH2]",
+        "CC.C=C"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "One molecule gains H while the other loses H. Both radicals are consumed."
+        ],
+        [
+          "Scope",
+          "Two ethyl radicals give two closed-shell products in the spin-compatible channel. Radical combination to butane competes. No branching ratio is inferred."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Two ethyl radicals give two closed-shell products in the spin-compatible channel. Radical combination to butane competes. No branching ratio is inferred. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/radical-disproportionation.svg",
+        "href": "mechanisms/v050/radical-disproportionation.svg",
+        "alt": "Mapped steps of Radical disproportionation",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "2 CH₃CH₂• → CH₃CH₃ + CH₂=CH₂",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Radical disproportionation?"
+      }
+    },
+    {
+      "id": "thiol-ene",
+      "name": "Radical thiol–ene addition",
+      "family": "Radical reactions",
+      "equation": "CH₃SH + CH₂=CHCH₃ → CH₃SCH₂CH₂CH₃",
+      "conditions": "A radical chain with a pre-existing thiyl radical.",
+      "selectivity": "This anti-Markovnikov branch illustrates transfer to thiol. Other radical fates depend on the substrates.",
+      "aliases": [
+        "Thiol–ene click reaction",
+        "Thiyl radical addition"
+      ],
+      "summary": "This anti-Markovnikov branch illustrates transfer to thiol. Other radical fates depend on the substrates.",
+      "scope": "Two propagation events. One thiyl radical enters and another leaves. The net equation cancels that species, while the maps keep the two sulfur atoms distinct.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Add a thiyl radical",
+          "code": "2211",
+          "flow": "Sulfur supplies one electron and the π bond supplies the other for the new C–S bond. The remaining π electron moves to the internal carbon.",
+          "orbital": "A sulfur singly occupied orbital interacts with the alkene π system.",
+          "geometry": "Terminal attack on propene leaves a secondary carbon radical in this branch.",
+          "equation": "CH₃S• + CH₂=CHCH₃ + HSCH₃ → CH₃SCH₂CH•CH₃ + HSCH₃",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Inherited event label. Its meaning is limited to the stated teaching model.",
+          "why": [
+            "Open-shell participants",
+            "A sulfur singly occupied orbital interacts with the alkene π system.",
+            "Sulfur supplies one electron and the π bond supplies the other for the new C–S bond. The remaining π electron moves to the internal carbon.",
+            "Terminal attack on propene leaves a secondary carbon radical in this branch."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/thiol-ene-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃S• + CH₂=CHCH₃ + HSCH₃",
+            "productStructure": "CH₃SCH₂CH•CH₃ + HSCH₃",
+            "electronMoves": [
+              [
+                [
+                  2
+                ],
+                [
+                  2,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  2,
+                  3
+                ],
+                1
+              ],
+              [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4
+                ],
+                1
+              ]
+            ],
+            "reviewLegend": "Sulfur supplies one electron and the π bond supplies the other for the new C–S bond. The remaining π electron moves to the internal carbon.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Pass the radical to another sulfur",
+          "code": "2222",
+          "flow": "The carbon radical takes H from another thiol. One S–H electron joins the new C–H bond, leaving the other on sulfur.",
+          "orbital": "The carbon singly occupied orbital interacts with the S–H σ bond.",
+          "geometry": "A C···H···S alignment allows H-atom transfer and continued propagation.",
+          "equation": "CH₃SCH₂CH•CH₃ + HSCH₃ → CH₃SCH₂CH₂CH₃ + •SCH₃",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Open-shell participants",
+            "The carbon singly occupied orbital interacts with the S–H σ bond.",
+            "The carbon radical takes H from another thiol. One S–H electron joins the new C–H bond, leaving the other on sulfur.",
+            "A C···H···S alignment allows H-atom transfer and continued propagation."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/thiol-ene-2.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "CH₃SCH₂CH•CH₃ + HSCH₃",
+            "productStructure": "CH₃SCH₂CH₂CH₃ + •SCH₃",
+            "electronMoves": [
+              [
+                [
+                  4
+                ],
+                [
+                  4,
+                  6
+                ],
+                1
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  4,
+                  6
+                ],
+                1
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  7
+                ],
+                1
+              ]
+            ],
+            "reviewLegend": "The carbon radical takes H from another thiol. One S–H electron joins the new C–H bond, leaving the other on sulfur.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-thiol"
+      ],
+      "referenceLocators": [
+        "Radical thiol–ene addition and hydrogen transfer. Initiation and termination are excluded."
+      ],
+      "representativeSmiles": [
+        "C[S].C=CC.CS",
+        "CSCCC.C[S]"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "This anti-Markovnikov branch illustrates transfer to thiol. Other radical fates depend on the substrates."
+        ],
+        [
+          "Scope",
+          "Two propagation events. One thiyl radical enters and another leaves. The net equation cancels that species, while the maps keep the two sulfur atoms distinct."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "Two propagation events. One thiyl radical enters and another leaves. The net equation cancels that species, while the maps keep the two sulfur atoms distinct. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/thiol-ene.svg",
+        "href": "mechanisms/v050/thiol-ene.svg",
+        "alt": "Mapped steps of Radical thiol–ene addition",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₃SH + CH₂=CHCH₃ → CH₃SCH₂CH₂CH₃",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Radical thiol–ene addition?"
+      }
+    },
+    {
+      "id": "amine-electron-transfer",
+      "name": "Amine single-electron transfer",
+      "family": "Oxidation and reduction",
+      "equation": "PhNMe₂ + PINO• ⇌ [PhNMe₂]•⁺ + PINO⁻",
+      "conditions": "An electron donor and an N-oxyl radical in an encounter pair.",
+      "selectivity": "In the proposed electron-first branch, charge separates before any C–H bond breaks. A direct H-atom transfer would also move H.",
+      "aliases": [
+        "Amine SET",
+        "PINO electron transfer",
+        "One-electron oxidation"
+      ],
+      "summary": "In the proposed electron-first branch, charge separates before any C–H bond breaks. A direct H-atom transfer would also move H.",
+      "scope": "One proposed reversible step of dimethylaniline oxidation by phthalimide-N-oxyl (PINO). A subsequent proton transfer is outside this view. Dots give one Lewis contributor, without assigning a measured spin density.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Transfer one electron",
+          "code": null,
+          "flow": "One electron from the arylamine fills the singly occupied acceptor. The amine becomes a radical cation and the N-oxyl becomes an anion. Every bond stays in place.",
+          "orbital": "The drawn nitrogen lone pair and oxygen radical denote the donor and acceptor. Spin and charge can delocalize over the conjugated groups.",
+          "geometry": "The partners need electronic coupling. The medium and molecular geometries can reorganize despite the unchanged formal bonds.",
+          "equation": "PhNMe₂ + PINO• → [PhNMe₂]•⁺ + PINO⁻",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "unassigned-boundary",
+          "assignmentNote": "The O4 and R4 axes allow electron transfer. No complete code in this codebook describes this event, and no unique geometry digit is assigned.",
+          "why": [
+            "Open-shell participants",
+            "The drawn nitrogen lone pair and oxygen radical denote the donor and acceptor. Spin and charge can delocalize over the conjugated groups.",
+            "One electron from the arylamine fills the singly occupied acceptor. The amine becomes a radical cation and the N-oxyl becomes an anion. Every bond stays in place.",
+            "The partners need electronic coupling. The medium and molecular geometries can reorganize despite the unchanged formal bonds."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/amine-electron-transfer-1.svg",
+            "arrowCount": 1,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "PhNMe₂ + PINO•",
+            "productStructure": "[PhNMe₂]•⁺ + PINO⁻",
+            "electronMoves": [
+              [
+                [
+                  2
+                ],
+                [
+                  6
+                ],
+                1
+              ]
+            ],
+            "reviewLegend": "One electron from the arylamine fills the singly occupied acceptor. The amine becomes a radical cation and the N-oxyl becomes an anion. Every bond stays in place.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-pino"
+      ],
+      "referenceLocators": [
+        "The electron-transfer proposal in the kinetic study of dimethylaniline derivatives. The drawn ion pair stops before deprotonation and later chemistry."
+      ],
+      "representativeSmiles": [
+        "CN(C)c1ccccc1.[O]N1C(=O)c2ccccc2C1=O",
+        "C[N+](C)c1ccccc1.[O-]N1C(=O)c2ccccc2C1=O"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "charge-transfer event",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "In the proposed electron-first branch, charge separates before any C–H bond breaks. A direct H-atom transfer would also move H."
+        ],
+        [
+          "Scope",
+          "One proposed reversible step of dimethylaniline oxidation by phthalimide-N-oxyl (PINO). A subsequent proton transfer is outside this view. Dots give one Lewis contributor, without assigning a measured spin density."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "One proposed reversible step of dimethylaniline oxidation by phthalimide-N-oxyl (PINO). A subsequent proton transfer is outside this view. Dots give one Lewis contributor, without assigning a measured spin density. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/amine-electron-transfer.svg",
+        "href": "mechanisms/v050/amine-electron-transfer.svg",
+        "alt": "Mapped steps of Amine single-electron transfer",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "PhNMe₂ + PINO• ⇌ [PhNMe₂]•⁺ + PINO⁻",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Amine single-electron transfer?"
+      }
+    },
+    {
+      "id": "morita-baylis-hillman",
+      "name": "Morita–Baylis–Hillman reaction",
+      "family": "Carbon–carbon bond formation",
+      "equation": "CH₂=CHC(=O)Me + CH₂O → CH₂=C(CH₂OH)C(=O)Me",
+      "conditions": "A polar catalytic cycle with a tertiary amine. The catalyst appears in both endpoint graphs.",
+      "selectivity": "An activated alkene supplies the nucleophilic α carbon for addition to the aldehyde. Elimination then recovers the alkene and amine.",
+      "aliases": [
+        "Baylis–Hillman reaction",
+        "MBH reaction",
+        "Morita Baylis Hillman"
+      ],
+      "summary": "An activated alkene supplies the nucleophilic α carbon for addition to the aldehyde. Elimination then recovers the alkene and amine.",
+      "scope": "A minimal tertiary-amine cycle using methyl vinyl ketone and formaldehyde. Acid–base steps are condensed. Other substrates, catalysts and solvents can change their order or rate.",
+      "level": "Intermediate",
+      "note": "",
+      "steps": [
+        {
+          "title": "Add a tertiary amine",
+          "code": "1133",
+          "flow": "The amine adds at the enone β carbon. Both π pairs shift to give a zwitterionic enolate.",
+          "orbital": "Amine lone-pair donation into the enone π* system couples bond formation to polarization toward oxygen.",
+          "geometry": "The terminal carbon becomes tetrahedral. The enolate remains conjugated.",
+          "equation": "Me₃N + CH₂=CHC(=O)Me + CH₂O → Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "Amine lone-pair donation into the enone π* system couples bond formation to polarization toward oxygen.",
+            "The amine adds at the enone β carbon. Both π pairs shift to give a zwitterionic enolate.",
+            "The terminal carbon becomes tetrahedral. The enolate remains conjugated."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/morita-baylis-hillman-1.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Me₃N + CH₂=CHC(=O)Me + CH₂O",
+            "productStructure": "Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O",
+            "electronMoves": [
+              [
+                [
+                  2
+                ],
+                [
+                  2,
+                  5
+                ],
+                2
+              ],
+              [
+                [
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  8,
+                  9
+                ],
+                [
+                  9
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The amine adds at the enone β carbon. Both π pairs shift to give a zwitterionic enolate.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Form a carbon–carbon bond",
+          "code": "1133",
+          "flow": "The enolate restores the ketone as its α carbon attacks formaldehyde. The aldehyde π pair moves to oxygen.",
+          "orbital": "The enolate π donor and aldehyde π* acceptor couple across the new C–C bond.",
+          "geometry": "The aldehyde carbon and the former enolate carbon become tetrahedral.",
+          "equation": "Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O → Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "The enolate π donor and aldehyde π* acceptor couple across the new C–C bond.",
+            "The enolate restores the ketone as its α carbon attacks formaldehyde. The aldehyde π pair moves to oxygen.",
+            "The aldehyde carbon and the former enolate carbon become tetrahedral."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/morita-baylis-hillman-2.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Me₃N⁺CH₂CH=C(O⁻)Me + CH₂O",
+            "productStructure": "Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me",
+            "electronMoves": [
+              [
+                [
+                  9
+                ],
+                [
+                  8,
+                  9
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  8
+                ],
+                [
+                  6,
+                  11
+                ],
+                2
+              ],
+              [
+                [
+                  11,
+                  12
+                ],
+                [
+                  12
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "The enolate restores the ketone as its α carbon attacks formaldehyde. The aldehyde π pair moves to oxygen.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Exchange protons through the medium",
+          "code": "1122",
+          "flow": "Net proton exchange converts the alkoxide into an alcohol. Removal of the α proton gives another enolate.",
+          "orbital": "An acid and a base can relay protons while the ketone stabilizes the enolate.",
+          "geometry": "The flat map omits solvent positions. No direct four-membered proton-transfer transition structure is assumed.",
+          "equation": "Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me → Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me",
+          "eventKind": "grouped-stage",
+          "assignmentStatus": "consistent-with-convention",
+          "assignmentNote": "Grouped acid–base steps. H7 tracks the net exchange. Solvent can exchange proton identities, and 1122 omits the accompanying π changes.",
+          "why": [
+            "Paired-electron model",
+            "An acid and a base can relay protons while the ketone stabilizes the enolate.",
+            "Net proton exchange converts the alkoxide into an alcohol. Removal of the α proton gives another enolate.",
+            "The flat map omits solvent positions. No direct four-membered proton-transfer transition structure is assumed."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/morita-baylis-hillman-3.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Me₃N⁺CH₂CH(CH₂O⁻)C(=O)Me",
+            "productStructure": "Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me",
+            "electronMoves": [
+              [
+                [
+                  12
+                ],
+                [
+                  7,
+                  12
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  7
+                ],
+                [
+                  6,
+                  8
+                ],
+                2
+              ],
+              [
+                [
+                  8,
+                  9
+                ],
+                [
+                  9
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Net proton exchange converts the alkoxide into an alcohol. Removal of the α proton gives another enolate.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        },
+        {
+          "title": "Eliminate and recover the amine",
+          "code": "1133",
+          "flow": "Oxygen restores the ketone and a terminal alkene forms. The C–N pair returns to nitrogen, regenerating the catalyst.",
+          "orbital": "Enolate donation couples alkene formation to cleavage of the bond to ammonium.",
+          "geometry": "The new alkene approaches planarity as neutral amine departs.",
+          "equation": "Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me → Me₃N + CH₂=C(CH₂OH)C(=O)Me",
+          "eventKind": "elementary-model",
+          "assignmentStatus": "candidate",
+          "assignmentNote": "Provisional event label. The arrows specify formal electron pairs and bonds, without assigning numerical bond orders.",
+          "why": [
+            "Paired-electron model",
+            "Enolate donation couples alkene formation to cleavage of the bond to ammonium.",
+            "Oxygen restores the ketone and a terminal alkene forms. The C–N pair returns to nitrogen, regenerating the catalyst.",
+            "The new alkene approaches planarity as neutral amine departs."
+          ],
+          "diagram": "mapped",
+          "diagramScope": "Atom-mapped teaching model",
+          "eventFigure": {
+            "src": "mechanisms/v050/morita-baylis-hillman-4.svg",
+            "arrowCount": 3,
+            "scope": "Before and after states with stable atom IDs. Only donating lone pairs are drawn.",
+            "reactantStructure": "Me₃N⁺CH₂C(CH₂OH)=C(O⁻)Me",
+            "productStructure": "Me₃N + CH₂=C(CH₂OH)C(=O)Me",
+            "electronMoves": [
+              [
+                [
+                  9
+                ],
+                [
+                  8,
+                  9
+                ],
+                2
+              ],
+              [
+                [
+                  6,
+                  8
+                ],
+                [
+                  5,
+                  6
+                ],
+                2
+              ],
+              [
+                [
+                  2,
+                  5
+                ],
+                [
+                  2
+                ],
+                2
+              ]
+            ],
+            "reviewLegend": "Oxygen restores the ketone and a terminal alkene forms. The C–N pair returns to nitrogen, regenerating the catalyst.",
+            "representation": "Atom-mapped Lewis graph"
+          }
+        }
+      ],
+      "sources": [
+        "flow-mbh"
+      ],
+      "referenceLocators": [
+        "Acid–base exchange and elimination in an alcohol-mediated MBH study. Its substrates differ from this simplified enone example."
+      ],
+      "representativeSmiles": [
+        "CN(C)C.C=CC(C)=O.C=O",
+        "CN(C)C.C=C(CO)C(C)=O"
+      ],
+      "structureRepresentation": "Full start and end inventory of the displayed model, including any catalyst or chain carrier.",
+      "releaseAdded": "0.5.0",
+      "entryType": "scoped synthetic transformation",
+      "facts": [
+        [
+          "Selectivity and competition",
+          "An activated alkene supplies the nucleophilic α carbon for addition to the aldehyde. Elimination then recovers the alkene and amine."
+        ],
+        [
+          "Scope",
+          "A minimal tertiary-amine cycle using methyl vinyl ketone and formaldehyde. Acid–base steps are condensed. Other substrates, catalysts and solvents can change their order or rate."
+        ]
+      ],
+      "mechanismComplete": true,
+      "mechanismNote": "A minimal tertiary-amine cycle using methyl vinyl ketone and formaldehyde. Acid–base steps are condensed. Other substrates, catalysts and solvents can change their order or rate. The maps conserve atoms, formal charge and valence electrons. An event can summarize a solvent relay.",
+      "figure": {
+        "src": "mechanisms/v050/morita-baylis-hillman.svg",
+        "href": "mechanisms/v050/morita-baylis-hillman.svg",
+        "alt": "Mapped steps of Morita–Baylis–Hillman reaction",
+        "credit": "Ochem Atlas",
+        "match": "exact",
+        "coverage": "complete",
+        "reviewed": true,
+        "rightsStatus": "original",
+        "reviewNote": "Original mapped Lewis drawings of the stated model. Positions are schematic.",
+        "license": "CC BY-NC-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "display": true
+      },
+      "quantumData": {
+        "status": "not-yet-computed",
+        "descriptors": [],
+        "note": "This entry has formal atom and electron checks only. Its structure drawings have no calculated energies.",
+        "literatureCases": [],
+        "literatureInsights": [],
+        "performedCalculations": [],
+        "evidenceTypes": [
+          "textbook-qualitative-model"
+        ],
+        "proposedProtocol": {
+          "model": "CH₂=CHC(=O)Me + CH₂O → CH₂=C(CH₂OH)C(=O)Me",
+          "workflow": "Specify all participants, charge, spin and medium. Test candidate stationary points and their connectivity before interpreting bond changes."
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "scope": "Formal electron and charge checks within an authored mechanism.",
+        "researchNeeded": "Which competing pathways and molecular environments change the outcome of Morita–Baylis–Hillman reaction?"
       }
     }
   ]
