@@ -25,6 +25,9 @@
   <script src="fluoride/series.js?v=0.5.0" defer></script>
   <script src="fluoride-fields.js?v=0.5.0" defer></script>
   <script src="fluoride.js?v=0.5.0" defer></script>
+  <link rel="stylesheet" href="endpoints.css?v=0.5.0">
+  <script src="fluoride-endpoints/summary.js?v=0.5.0" defer></script>
+  <script src="endpoints.js?v=0.5.0" defer></script>
   <script src="app.js?v=0.5.0" defer></script>
   <script src="reaction-lab.js?v=0.5.0" defer></script>
 </head>
@@ -55,6 +58,10 @@
   <details class="fr-panel" id="model-response">
     <summary><span class="fr-tag">COMPUTED COMPARISON</span><strong>Where does fluoride attack?</strong><span>F⁻ + CH₃CH₂Cl · E2 and SN2</span></summary>
     <div id="fr-content"><p>Interactive values require JavaScript and the local dataset. <a href="fluoride/summary.json">Read the underlying record ↗</a></p></div>
+    <details id="rhf-endpoints">
+      <summary><span>RHF ENDPOINTS</span>Where did the two directions lead?</summary>
+      <div id="ep-view"><p><a href="fluoride-endpoints/stationary.csv" download>Stationary structures CSV</a> · <a href="fluoride-endpoints/endpoints.zip" download>Replay the RHF calculations</a></p></div>
+    </details>
   </details>
 </section>
 
