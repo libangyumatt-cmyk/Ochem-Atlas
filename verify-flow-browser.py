@@ -200,6 +200,9 @@ def run(browser,url,out,width,full=True):
         page.wait_for_function("()=>document.querySelector('#rr-legend').textContent.includes('GEOMETRY DIFFERENCE')")
         status("diels-alder:0")
         act("#rr-open")
+        # A fragment link schedules hashchange. The closed dialog still holds Henry's title.
+        loc("#reaction-dialog[open]").wait_for(state="visible")
+        assert page.url.endswith("#reaction/diels-alder?step=1")
         assert "Diels" in loc("#dialog-title").inner_text()
         page.keyboard.press("Escape")
         loc("#reaction-dialog").wait_for(state="hidden")
