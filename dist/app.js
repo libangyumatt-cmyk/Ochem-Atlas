@@ -51,13 +51,13 @@
  $('#candidate-filter').addEventListener('change',e=>{filters.candidate=e.target.checked;renderCards();});
  $('#flow-filter').addEventListener('change',e=>{filters.flow=e.target.checked;renderCards();});
  $('#flow-browse').addEventListener('click',()=>{
-   reset();filters.flow=true;syncFilters();location.hash='atlas';$('#search').focus({preventScroll:true});
+   reset();filters.flow=true;syncFilters();window.SorgNavigation?.activate('atlas');location.hash='atlas';$('#search').focus({preventScroll:true});
  });
  window.SorgFlow?.compare($('#flow-compare'),(id,step)=>openReaction(id,false,step));
  $('#saved-filter').addEventListener('change',e=>{filters.saved=e.target.checked;renderCards();});
  $('#reset').addEventListener('click',reset);$('#empty-reset').addEventListener('click',reset);
- $('#show-saved').addEventListener('click',()=>{reset();filters.saved=true;syncFilters();$('#atlas').scrollIntoView({behavior:'smooth'});});
- document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('#reaction-dialog').open&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus();$('#atlas').scrollIntoView({behavior:'smooth'});}});
+ $('#show-saved').addEventListener('click',()=>{reset();filters.saved=true;syncFilters();window.SorgNavigation?.activate('atlas');location.hash='atlas';$('#atlas').scrollIntoView({behavior:'smooth'});});
+ document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('#reaction-dialog').open&&(!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)||document.activeElement.closest('[hidden]'))){e.preventDefault();window.SorgNavigation?.activate('atlas');location.hash='atlas';$('#search').focus();$('#atlas').scrollIntoView({behavior:'smooth'});}});
 
  function renderHero(){const r=D.reactions.find(r=>r.id===heroId);$('#hero-example').innerHTML=`<div class="hero-codes">${r.steps.map(s=>`<div>${code(s.code,'hero-code')}<div class="code-labels"><span>S</span><span>O</span><span>R</span><span>G</span></div></div>`).join('<span class="path-arrow">→</span>')}</div><div class="hero-example-name">${r.name}</div><div class="hero-mechanism">${window.SorgDiagram(r.steps[0].diagram)}</div>`;$$('[data-hero]').forEach(b=>{const a=b.dataset.hero===heroId;b.classList.toggle('active',a);b.setAttribute('aria-pressed',String(a));});}
  $$('[data-hero]').forEach(b=>b.addEventListener('click',()=>{heroId=b.dataset.hero;renderHero();}));
